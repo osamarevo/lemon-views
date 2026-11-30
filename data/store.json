@@ -7,13 +7,13 @@
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-11-30T00:39:12.932273+03:00",
+   "at": "2026-11-30T06:18:12.122808+03:00",
    "error": "IG_USER_ID / IG_ACCESS_TOKEN not set",
    "last_ok": null
   },
   "youtube": {
    "ok": false,
-   "at": "2026-11-30T00:39:12.932273+03:00",
+   "at": "2026-11-30T06:18:12.122808+03:00",
    "error": "YT_API_KEY / YT_CHANNEL_ID not set",
    "last_ok": null
   }
