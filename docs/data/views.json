@@ -1,28 +1,28 @@
 {
  "demo": false,
- "updated": "2026-12-01T16:11:44.255810+03:00",
+ "updated": "2026-12-01T16:16:14.481609+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 51302,
+ "total": 51426,
  "platforms": {
-  "instagram": 51302
+  "instagram": 51426
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-01T16:11:44.255810+03:00"
+   "at": "2026-12-01T16:16:14.481609+03:00"
   },
   "youtube": {
    "ok": false,
-   "at": "2026-12-01T16:11:44.255810+03:00"
+   "at": "2026-12-01T16:16:14.481609+03:00"
   },
   "tiktok": {
    "ok": false,
-   "at": "2026-12-01T16:11:44.255810+03:00"
+   "at": "2026-12-01T16:16:14.481609+03:00"
   }
  },
  "history": [
@@ -36,7 +36,7 @@
   },
   {
    "date": "2026-12-01",
-   "total": 51302
+   "total": 51426
   }
  ],
  "top": [
@@ -45,28 +45,28 @@
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 33138
+   "views": 33222
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 14569
+   "views": 14605
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "lemonproductionss",
    "url": "https://www.instagram.com/reel/DgVY_z4t03Y/",
-   "views": 1949
+   "views": 1950
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "عاجل من ليمون برودكشن، الفريق قرر يبيع مشاهدات حقيقية!",
    "url": "https://www.instagram.com/reel/DgQPvM2i1E1/",
-   "views": 1066
+   "views": 1067
   },
   {
    "platform": "instagram",
@@ -94,7 +94,7 @@
    "type": "story",
    "title": "🇰🇼☔️",
    "url": "https://www.instagram.com/stories/lemonproductionss/4042533996134496333",
-   "views": 10
+   "views": 11
   }
  ]
 }
