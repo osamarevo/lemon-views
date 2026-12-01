@@ -1,28 +1,29 @@
 {
  "demo": false,
- "updated": "2026-12-01T16:16:14.481609+03:00",
+ "updated": "2026-12-01T16:22:13.714428+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 51426,
+ "total": 72467,
  "platforms": {
-  "instagram": 51426
+  "instagram": 51576,
+  "tiktok": 20891
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-01T16:16:14.481609+03:00"
+   "at": "2026-12-01T16:22:13.714428+03:00"
   },
   "youtube": {
    "ok": false,
-   "at": "2026-12-01T16:16:14.481609+03:00"
+   "at": "2026-12-01T16:22:13.714428+03:00"
   },
   "tiktok": {
-   "ok": false,
-   "at": "2026-12-01T16:16:14.481609+03:00"
+   "ok": true,
+   "at": "2026-12-01T16:22:13.714428+03:00"
   }
  },
  "history": [
@@ -36,7 +37,7 @@
   },
   {
    "date": "2026-12-01",
-   "total": 51426
+   "total": 72467
   }
  ],
  "top": [
@@ -45,14 +46,21 @@
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 33222
+   "views": 33326
+  },
+  {
+   "platform": "tiktok",
+   "type": "video",
+   "title": "بدك مليوم مشاهده  شوف الفديو  #مليون#فيو#لايك#كومنت ",
+   "url": "https://www.tiktok.com/@lemonproductuionss/video/7712842833593470260?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
+   "views": 20545
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 14605
+   "views": 14649
   },
   {
    "platform": "instagram",
@@ -76,25 +84,18 @@
    "views": 378
   },
   {
+   "platform": "tiktok",
+   "type": "video",
+   "title": "",
+   "url": "https://www.tiktok.com/@lemonproductuionss/video/7713299797184400658?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
+   "views": 346
+  },
+  {
    "platform": "instagram",
    "type": "reel",
    "title": "كل الشركات تبيعك خدمات، احنا نبيعك نتائج حقيقية تفيدك وتخلي شركتك تكبر 🚀",
    "url": "https://www.instagram.com/reel/DgQfxzPizH4/",
    "views": 119
-  },
-  {
-   "platform": "instagram",
-   "type": "story",
-   "title": "شاهدوا حلقة بودكاست البساط أحمدي الجديدة 💙",
-   "url": "https://www.instagram.com/stories/lemonproductionss/4042464769113451210",
-   "views": 63
-  },
-  {
-   "platform": "instagram",
-   "type": "story",
-   "title": "🇰🇼☔️",
-   "url": "https://www.instagram.com/stories/lemonproductionss/4042533996134496333",
-   "views": 11
   }
  ]
 }
