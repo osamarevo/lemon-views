@@ -1,29 +1,29 @@
 {
  "demo": false,
- "updated": "2026-12-01T16:22:13.714428+03:00",
+ "updated": "2026-12-01T20:38:19.819684+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 72467,
+ "total": 79235,
  "platforms": {
-  "instagram": 51576,
-  "tiktok": 20891
+  "instagram": 56992,
+  "tiktok": 22243
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-01T16:22:13.714428+03:00"
+   "at": "2026-12-01T20:38:19.819684+03:00"
   },
   "youtube": {
    "ok": false,
-   "at": "2026-12-01T16:22:13.714428+03:00"
+   "at": "2026-12-01T20:38:19.819684+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-01T16:22:13.714428+03:00"
+   "at": "2026-12-01T20:38:19.819684+03:00"
   }
  },
  "history": [
@@ -37,7 +37,7 @@
   },
   {
    "date": "2026-12-01",
-   "total": 72467
+   "total": 79235
   }
  ],
  "top": [
@@ -46,35 +46,35 @@
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 33326
+   "views": 37623
   },
   {
    "platform": "tiktok",
    "type": "video",
    "title": "بدك مليوم مشاهده  شوف الفديو  #مليون#فيو#لايك#كومنت ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7712842833593470260?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 20545
+   "views": 21880
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 14649
+   "views": 15616
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "lemonproductionss",
    "url": "https://www.instagram.com/reel/DgVY_z4t03Y/",
-   "views": 1950
+   "views": 1994
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "عاجل من ليمون برودكشن، الفريق قرر يبيع مشاهدات حقيقية!",
    "url": "https://www.instagram.com/reel/DgQPvM2i1E1/",
-   "views": 1067
+   "views": 1077
   },
   {
    "platform": "instagram",
@@ -88,7 +88,7 @@
    "type": "video",
    "title": "",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7713299797184400658?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 346
+   "views": 347
   },
   {
    "platform": "instagram",
