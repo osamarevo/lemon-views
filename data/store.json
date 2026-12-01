@@ -43,7 +43,7 @@
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
    "published": "2026-11-26T19:55:05+0000",
-   "views": 39916
+   "views": 40058
   },
   "instagram:18141192910650103": {
    "key": "instagram:18141192910650103",
@@ -61,7 +61,7 @@
    "title": "lemonproductionss",
    "url": "https://www.instagram.com/reel/DgVY_z4t03Y/",
    "published": "2026-11-29T17:50:14+0000",
-   "views": 2047
+   "views": 2053
   },
   "instagram:17964859932011207": {
    "key": "instagram:17964859932011207",
@@ -70,7 +70,7 @@
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
    "published": "2026-11-29T11:15:53+0000",
-   "views": 15951
+   "views": 15970
   },
   "instagram:18020418332747206": {
    "key": "instagram:18020418332747206",
@@ -79,7 +79,7 @@
    "title": "Your favorite weather?",
    "url": "https://www.instagram.com/stories/lemonproductionss/4042536720083277662",
    "published": "2026-12-01T12:25:51+0000",
-   "views": 49
+   "views": 50
   },
   "instagram:18112791155365510": {
    "key": "instagram:18112791155365510",
@@ -115,7 +115,7 @@
    "title": "🍕🎬",
    "url": "https://www.instagram.com/stories/lemonproductionss/4042657295435023325",
    "published": "2026-12-01T16:25:17+0000",
-   "views": 38
+   "views": 42
   },
   "tiktok:7714353038445563143": {
    "key": "tiktok:7714353038445563143",
@@ -130,23 +130,23 @@
  "history": {
   "2026-11-29": 0,
   "2026-11-30": 0,
-  "2026-12-01": 83283
+  "2026-12-01": 83455
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-01T22:59:32.462772+03:00",
+   "at": "2026-12-01T23:09:40.769192+03:00",
    "posts": 11
   },
   "youtube": {
    "ok": false,
-   "at": "2026-12-01T22:59:32.462772+03:00",
+   "at": "2026-12-01T23:09:40.769192+03:00",
    "error": "YT_API_KEY / YT_CHANNEL_ID not set",
    "last_ok": null
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-01T22:59:32.462772+03:00",
+   "at": "2026-12-01T23:09:40.769192+03:00",
    "posts": 3
   }
  }
