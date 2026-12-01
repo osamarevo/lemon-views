@@ -200,7 +200,7 @@ def fetch_youtube(cfg, start):
 
 # ---------------------------------------------------------------- TikTok
 def fetch_tiktok(cfg, start):
-    ck, cs, rt = (os.environ.get(k) for k in
+    ck, cs, rt = ((os.environ.get(k) or "").strip() for k in
                   ("TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET", "TIKTOK_REFRESH_TOKEN"))
     if not (ck and cs and rt):
         raise RuntimeError("TIKTOK_* secrets not set")
