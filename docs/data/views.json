@@ -1,24 +1,24 @@
 {
  "demo": false,
- "updated": "2026-12-01T15:30:54.013030+03:00",
+ "updated": "2026-12-01T15:39:52.609832+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 3829,
+ "total": 50606,
  "platforms": {
-  "instagram": 3829
+  "instagram": 50606
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-01T15:30:54.013030+03:00"
+   "at": "2026-12-01T15:39:52.609832+03:00"
   },
   "youtube": {
    "ok": false,
-   "at": "2026-12-01T15:30:54.013030+03:00"
+   "at": "2026-12-01T15:39:52.609832+03:00"
   }
  },
  "history": [
@@ -32,21 +32,35 @@
   },
   {
    "date": "2026-12-01",
-   "total": 3829
+   "total": 50606
   }
  ],
  "top": [
   {
    "platform": "instagram",
    "type": "reel",
-   "title": "⁨\t⁨\tالتحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
+   "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 2208
+   "views": 32650
   },
   {
    "platform": "instagram",
    "type": "reel",
-   "title": "⁨\tعاجل من ليمون برودكشن، الفريق قرر يبيع مشاهدات حقيقية!",
+   "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
+   "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
+   "views": 14385
+  },
+  {
+   "platform": "instagram",
+   "type": "reel",
+   "title": "lemonproductionss",
+   "url": "https://www.instagram.com/reel/DgVY_z4t03Y/",
+   "views": 1949
+  },
+  {
+   "platform": "instagram",
+   "type": "reel",
+   "title": "عاجل من ليمون برودكشن، الفريق قرر يبيع مشاهدات حقيقية!",
    "url": "https://www.instagram.com/reel/DgQPvM2i1E1/",
    "views": 1066
   },
@@ -69,7 +83,7 @@
    "type": "story",
    "title": "شاهدوا حلقة بودكاست البساط أحمدي الجديدة 💙",
    "url": "https://www.instagram.com/stories/lemonproductionss/4042464769113451210",
-   "views": 58
+   "views": 59
   },
   {
    "platform": "instagram",
