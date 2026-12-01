@@ -14,6 +14,7 @@ Each post keeps its latest known count, so a Story whose insights
 expire after 24h keeps the last number the platform reported.
 """
 import json
+import re
 import os
 import sys
 import urllib.error
@@ -106,24 +107,47 @@ def fetch_instagram(cfg, start):
                 m["media_product_type"] = "STORY"
                 items.append(m)
 
+    # collab posts owned by other accounts where we are an accepted collaborator
+    try:
+        url = "%s/%s/collaborative_media?%s" % (base, uid, urllib.parse.urlencode(
+            {"fields": fields + ",total_views_count", "limit": 50, "access_token": token}))
+        for _ in range(10):
+            if not url:
+                break
+            page = http(url)
+            for m in page.get("data", []):
+                if parse_time(m["timestamp"]) >= start:
+                    m["collab"] = True
+                    items.append(m)
+            url = page.get("paging", {}).get("next")
+    except Exception as e:
+        warn("instagram collaborative_media: %s" % e)
+
     posts = []
     for m in items:
-        try:
-            ins = http("%s/%s/insights?%s" % (base, m["id"], urllib.parse.urlencode(
-                {"metric": "views", "access_token": token})))
-            d = ins["data"][0]
-            views = d.get("total_value", {}).get("value")
-            if views is None:
-                views = d["values"][0]["value"]
-        except Exception as e:  # one bad post must not stop the run
-            warn("instagram %s: %s" % (m["id"], e))
+        # total_views = organic + ads + Facebook crossposts; "views" is organic only
+        views, err = (m.get("total_views_count") if m.get("collab") else None), None
+        for metric in ("total_views", "views"):
+            if views is not None:
+                break
+            try:
+                ins = http("%s/%s/insights?%s" % (base, m["id"], urllib.parse.urlencode(
+                    {"metric": metric, "access_token": token})))
+                d = ins["data"][0]
+                views = d.get("total_value", {}).get("value")
+                if views is None:
+                    views = d["values"][0]["value"]
+            except Exception as e:  # one bad post must not stop the run
+                err = e
+        if views is None:
+            warn("instagram %s: %s" % (m["id"], err))
             continue
         kind = (m.get("media_product_type") or m.get("media_type") or "").lower()
         posts.append({
             "key": "instagram:" + m["id"],
             "platform": "instagram",
             "type": {"reels": "reel", "story": "story", "feed": "post"}.get(kind, kind),
-            "title": (m.get("caption") or "").strip().split("\n")[0][:90],
+            "title": " ".join(re.sub("[\u2066-\u2069\u200e\u200f]", "", m.get("caption") or "").split("\n")[0].split())[:90],
             "url": m.get("permalink", ""),
             "published": m["timestamp"],
             "views": int(views),
