@@ -43,7 +43,7 @@
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
    "published": "2026-11-26T19:55:05+0000",
-   "views": 33073
+   "views": 33138
   },
   "instagram:18141192910650103": {
    "key": "instagram:18141192910650103",
@@ -52,7 +52,7 @@
    "title": "شاهدوا حلقة بودكاست البساط أحمدي الجديدة 💙",
    "url": "https://www.instagram.com/stories/lemonproductionss/4042464769113451210",
    "published": "2026-12-01T10:02:54+0000",
-   "views": 62
+   "views": 63
   },
   "instagram:18057731579591076": {
    "key": "instagram:18057731579591076",
@@ -70,7 +70,7 @@
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
    "published": "2026-11-29T11:15:53+0000",
-   "views": 14548
+   "views": 14569
   },
   "instagram:18020418332747206": {
    "key": "instagram:18020418332747206",
@@ -94,24 +94,24 @@
  "history": {
   "2026-11-29": 0,
   "2026-11-30": 0,
-  "2026-12-01": 51215
+  "2026-12-01": 51302
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-01T16:06:58.831303+03:00",
+   "at": "2026-12-01T16:11:44.255810+03:00",
    "posts": 10
   },
   "youtube": {
    "ok": false,
-   "at": "2026-12-01T16:06:58.831303+03:00",
+   "at": "2026-12-01T16:11:44.255810+03:00",
    "error": "YT_API_KEY / YT_CHANNEL_ID not set",
    "last_ok": null
   },
   "tiktok": {
    "ok": false,
-   "at": "2026-12-01T16:06:58.831303+03:00",
-   "error": "TIKTOK_* secrets not set",
+   "at": "2026-12-01T16:11:44.255810+03:00",
+   "error": "TikTok token refresh failed: {'error': 'invalid_client', 'error_description': 'Client key or secret is incorrect.', 'log_id': '20261201131153F9CF0B05C50D860B12FD'}",
    "last_ok": null
   }
  }
