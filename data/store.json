@@ -25,7 +25,7 @@
    "title": "كل الشركات تبيعك خدمات، احنا نبيعك نتائج حقيقية تفيدك وتخلي شركتك تكبر 🚀",
    "url": "https://www.instagram.com/reel/DgQfxzPizH4/",
    "published": "2026-11-27T20:06:26+0000",
-   "views": 119
+   "views": 120
   },
   "instagram:17894627496456573": {
    "key": "instagram:17894627496456573",
@@ -34,7 +34,7 @@
    "title": "عاجل من ليمون برودكشن، الفريق قرر يبيع مشاهدات حقيقية!",
    "url": "https://www.instagram.com/reel/DgQPvM2i1E1/",
    "published": "2026-11-27T17:47:02+0000",
-   "views": 1079
+   "views": 1080
   },
   "instagram:18432644575156122": {
    "key": "instagram:18432644575156122",
@@ -43,7 +43,7 @@
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
    "published": "2026-11-26T19:55:05+0000",
-   "views": 40389
+   "views": 40488
   },
   "instagram:18141192910650103": {
    "key": "instagram:18141192910650103",
@@ -61,7 +61,7 @@
    "title": "lemonproductionss",
    "url": "https://www.instagram.com/reel/DgVY_z4t03Y/",
    "published": "2026-11-29T17:50:14+0000",
-   "views": 2065
+   "views": 2069
   },
   "instagram:17964859932011207": {
    "key": "instagram:17964859932011207",
@@ -70,7 +70,7 @@
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
    "published": "2026-11-29T11:15:53+0000",
-   "views": 16027
+   "views": 16046
   },
   "instagram:18020418332747206": {
    "key": "instagram:18020418332747206",
@@ -130,23 +130,23 @@
  "history": {
   "2026-11-29": 0,
   "2026-11-30": 0,
-  "2026-12-01": 83862
+  "2026-12-01": 83986
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-01T23:40:05.956410+03:00",
+   "at": "2026-12-01T23:50:13.898472+03:00",
    "posts": 11
   },
   "youtube": {
    "ok": false,
-   "at": "2026-12-01T23:40:05.956410+03:00",
+   "at": "2026-12-01T23:50:13.898472+03:00",
    "error": "YT_API_KEY / YT_CHANNEL_ID not set",
    "last_ok": null
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-01T23:40:05.956410+03:00",
+   "at": "2026-12-01T23:50:13.898472+03:00",
    "posts": 3
   }
  }
