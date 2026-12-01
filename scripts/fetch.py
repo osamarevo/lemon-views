@@ -4,7 +4,7 @@
 Runs hourly on GitHub Actions. Uses only the standard library.
 Secrets come from environment variables (GitHub repository secrets):
 
-  IG_USER_ID, IG_ACCESS_TOKEN                 Instagram (Graph API)
+  IG_ACCESS_TOKEN (IG_USER_ID optional)        Instagram (Graph API)
   YT_API_KEY, YT_CHANNEL_ID                    YouTube Data API v3
   TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET,
   TIKTOK_REFRESH_TOKEN                         TikTok Display API
@@ -72,9 +72,17 @@ def warn(msg):
 # ---------------------------------------------------------------- Instagram
 def fetch_instagram(cfg, start):
     uid, token = os.environ.get("IG_USER_ID"), os.environ.get("IG_ACCESS_TOKEN")
-    if not uid or not token:
-        raise RuntimeError("IG_USER_ID / IG_ACCESS_TOKEN not set")
+    if not token:
+        raise RuntimeError("IG_ACCESS_TOKEN not set")
     base = "https://%s/%s" % (cfg.get("host", "graph.facebook.com"), cfg.get("api_version", "v23.0"))
+    if not uid:  # find the Instagram account linked to the token's Facebook page
+        pages = http("%s/me/accounts?%s" % (base, urllib.parse.urlencode(
+            {"fields": "name,instagram_business_account", "access_token": token}))).get("data", [])
+        linked = [p for p in pages if p.get("instagram_business_account")]
+        if not linked:
+            raise RuntimeError("no Instagram account linked to the pages this token can see")
+        uid = linked[0]["instagram_business_account"]["id"]
+        print("instagram: using account %s (page: %s)" % (uid, linked[0].get("name")))
     fields = "id,caption,media_type,media_product_type,permalink,timestamp"
 
     items = []
