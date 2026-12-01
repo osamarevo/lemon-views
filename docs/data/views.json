@@ -1,22 +1,24 @@
 {
  "demo": false,
- "updated": "2026-12-01T09:40:24.373096+03:00",
+ "updated": "2026-12-01T15:30:54.013030+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 0,
- "platforms": {},
+ "total": 3829,
+ "platforms": {
+  "instagram": 3829
+ },
  "status": {
   "instagram": {
-   "ok": false,
-   "at": "2026-12-01T09:40:24.373096+03:00"
+   "ok": true,
+   "at": "2026-12-01T15:30:54.013030+03:00"
   },
   "youtube": {
    "ok": false,
-   "at": "2026-12-01T09:40:24.373096+03:00"
+   "at": "2026-12-01T15:30:54.013030+03:00"
   }
  },
  "history": [
@@ -30,8 +32,51 @@
   },
   {
    "date": "2026-12-01",
-   "total": 0
+   "total": 3829
   }
  ],
- "top": []
+ "top": [
+  {
+   "platform": "instagram",
+   "type": "reel",
+   "title": "⁨\t⁨\tالتحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
+   "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
+   "views": 2208
+  },
+  {
+   "platform": "instagram",
+   "type": "reel",
+   "title": "⁨\tعاجل من ليمون برودكشن، الفريق قرر يبيع مشاهدات حقيقية!",
+   "url": "https://www.instagram.com/reel/DgQPvM2i1E1/",
+   "views": 1066
+  },
+  {
+   "platform": "instagram",
+   "type": "reel",
+   "title": "الفريق قرر يغير المعادلة في السوق، شوفوا التفاصيل!",
+   "url": "https://www.instagram.com/reel/DgQgOU-i5gU/",
+   "views": 378
+  },
+  {
+   "platform": "instagram",
+   "type": "reel",
+   "title": "كل الشركات تبيعك خدمات، احنا نبيعك نتائج حقيقية تفيدك وتخلي شركتك تكبر 🚀",
+   "url": "https://www.instagram.com/reel/DgQfxzPizH4/",
+   "views": 118
+  },
+  {
+   "platform": "instagram",
+   "type": "story",
+   "title": "شاهدوا حلقة بودكاست البساط أحمدي الجديدة 💙",
+   "url": "https://www.instagram.com/stories/lemonproductionss/4042464769113451210",
+   "views": 58
+  },
+  {
+   "platform": "instagram",
+   "type": "reel",
+   "title": "عاجل لأول مرة في العالم",
+   "url": "https://www.instagram.com/reel/DgQgalHi7wv/",
+   "views": 1
+  }
+ ]
 }

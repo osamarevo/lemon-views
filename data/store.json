@@ -1,20 +1,74 @@
 {
- "posts": {},
+ "posts": {
+  "instagram:18119183240010536": {
+   "key": "instagram:18119183240010536",
+   "platform": "instagram",
+   "type": "reel",
+   "title": "عاجل لأول مرة في العالم",
+   "url": "https://www.instagram.com/reel/DgQgalHi7wv/",
+   "published": "2026-11-27T20:10:52+0000",
+   "views": 1
+  },
+  "instagram:17918925660509748": {
+   "key": "instagram:17918925660509748",
+   "platform": "instagram",
+   "type": "reel",
+   "title": "الفريق قرر يغير المعادلة في السوق، شوفوا التفاصيل!",
+   "url": "https://www.instagram.com/reel/DgQgOU-i5gU/",
+   "published": "2026-11-27T20:10:07+0000",
+   "views": 378
+  },
+  "instagram:18347580211256342": {
+   "key": "instagram:18347580211256342",
+   "platform": "instagram",
+   "type": "reel",
+   "title": "كل الشركات تبيعك خدمات، احنا نبيعك نتائج حقيقية تفيدك وتخلي شركتك تكبر 🚀",
+   "url": "https://www.instagram.com/reel/DgQfxzPizH4/",
+   "published": "2026-11-27T20:06:26+0000",
+   "views": 118
+  },
+  "instagram:17894627496456573": {
+   "key": "instagram:17894627496456573",
+   "platform": "instagram",
+   "type": "reel",
+   "title": "⁨\tعاجل من ليمون برودكشن، الفريق قرر يبيع مشاهدات حقيقية!",
+   "url": "https://www.instagram.com/reel/DgQPvM2i1E1/",
+   "published": "2026-11-27T17:47:02+0000",
+   "views": 1066
+  },
+  "instagram:18432644575156122": {
+   "key": "instagram:18432644575156122",
+   "platform": "instagram",
+   "type": "reel",
+   "title": "⁨\t⁨\tالتحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
+   "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
+   "published": "2026-11-26T19:55:05+0000",
+   "views": 2208
+  },
+  "instagram:18141192910650103": {
+   "key": "instagram:18141192910650103",
+   "platform": "instagram",
+   "type": "story",
+   "title": "شاهدوا حلقة بودكاست البساط أحمدي الجديدة 💙",
+   "url": "https://www.instagram.com/stories/lemonproductionss/4042464769113451210",
+   "published": "2026-12-01T10:02:54+0000",
+   "views": 58
+  }
+ },
  "history": {
   "2026-11-29": 0,
   "2026-11-30": 0,
-  "2026-12-01": 0
+  "2026-12-01": 3829
  },
  "status": {
   "instagram": {
-   "ok": false,
-   "at": "2026-12-01T09:40:24.373096+03:00",
-   "error": "IG_USER_ID / IG_ACCESS_TOKEN not set",
-   "last_ok": null
+   "ok": true,
+   "at": "2026-12-01T15:30:54.013030+03:00",
+   "posts": 6
   },
   "youtube": {
    "ok": false,
-   "at": "2026-12-01T09:40:24.373096+03:00",
+   "at": "2026-12-01T15:30:54.013030+03:00",
    "error": "YT_API_KEY / YT_CHANNEL_ID not set",
    "last_ok": null
   }
