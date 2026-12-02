@@ -175,7 +175,12 @@ def fetch_youtube(cfg, start):
         q = {"part": "contentDetails", "playlistId": uploads, "maxResults": 50, "key": key}
         if token:
             q["pageToken"] = token
-        page = http(api + "playlistItems?" + urllib.parse.urlencode(q))
+        try:
+            page = http(api + "playlistItems?" + urllib.parse.urlencode(q))
+        except RuntimeError as e:
+            if str(e).startswith("HTTP 404"):  # no public videos yet: uploads list doesn't exist
+                return []
+            raise
         older = False
         for it in page.get("items", []):
             if parse_time(it["contentDetails"].get("videoPublishedAt", "1970-01-01T00:00:00Z")) < start:
