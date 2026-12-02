@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-02T19:34:27.109914+03:00",
+ "updated": "2026-12-02T19:44:39.296766+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 101175,
+ "total": 101375,
  "platforms": {
-  "instagram": 77456,
-  "tiktok": 23689,
-  "youtube": 30
+  "instagram": 77651,
+  "tiktok": 23690,
+  "youtube": 34
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-02T19:34:27.109914+03:00"
+   "at": "2026-12-02T19:44:39.296766+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-02T19:34:27.109914+03:00"
+   "at": "2026-12-02T19:44:39.296766+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-02T19:34:27.109914+03:00"
+   "at": "2026-12-02T19:44:39.296766+03:00"
   }
  },
  "history": [
@@ -42,7 +42,7 @@
   },
   {
    "date": "2026-12-02",
-   "total": 101175
+   "total": 101375
   }
  ],
  "top": [
@@ -51,7 +51,7 @@
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 53744
+   "views": 53895
   },
   {
    "platform": "tiktok",
@@ -65,28 +65,28 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 18593
+   "views": 18628
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "lemonproductionss",
    "url": "https://www.instagram.com/reel/DgVY_z4t03Y/",
-   "views": 2454
+   "views": 2457
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "عاجل من ليمون برودكشن، الفريق قرر يبيع مشاهدات حقيقية!",
    "url": "https://www.instagram.com/reel/DgQPvM2i1E1/",
-   "views": 1119
+   "views": 1120
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "نزلنا معرض ‪@nexustechkw‬ وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أح",
    "url": "https://www.instagram.com/reel/DgcjRljiqX9/",
-   "views": 623
+   "views": 628
   },
   {
    "platform": "instagram",
