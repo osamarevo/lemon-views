@@ -1,29 +1,29 @@
 {
  "demo": false,
- "updated": "2026-12-02T16:51:04.587449+03:00",
+ "updated": "2026-12-02T17:01:13.997657+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 97707,
+ "total": 97901,
  "platforms": {
-  "instagram": 74057,
-  "tiktok": 23650
+  "instagram": 74250,
+  "tiktok": 23651
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-02T16:51:04.587449+03:00"
+   "at": "2026-12-02T17:01:13.997657+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-02T16:51:04.587449+03:00"
+   "at": "2026-12-02T17:01:13.997657+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-02T16:51:04.587449+03:00"
+   "at": "2026-12-02T17:01:13.997657+03:00"
   }
  },
  "history": [
@@ -41,7 +41,7 @@
   },
   {
    "date": "2026-12-02",
-   "total": 97707
+   "total": 97901
   }
  ],
  "top": [
@@ -50,7 +50,7 @@
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 51398
+   "views": 51518
   },
   {
    "platform": "tiktok",
@@ -64,21 +64,21 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 17981
+   "views": 18012
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "lemonproductionss",
    "url": "https://www.instagram.com/reel/DgVY_z4t03Y/",
-   "views": 2362
+   "views": 2368
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "عاجل من ليمون برودكشن، الفريق قرر يبيع مشاهدات حقيقية!",
    "url": "https://www.instagram.com/reel/DgQPvM2i1E1/",
-   "views": 1105
+   "views": 1106
   },
   {
    "platform": "instagram",
@@ -99,7 +99,7 @@
    "type": "reel",
    "title": "نزلنا معرض ‪@nexustechkw‬ وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أح",
    "url": "https://www.instagram.com/reel/DgcjRljiqX9/",
-   "views": 310
+   "views": 343
   }
  ]
 }
