@@ -8,7 +8,7 @@
   "utc_offset_hours": 3,
   "platforms": {
     "instagram": { "enabled": true, "host": "graph.facebook.com", "api_version": "v27.0", "include_stories": true },
-    "youtube":   { "enabled": true },
+    "youtube":   { "enabled": true, "channel": "UC8rZbtYKhAByjCux76R-vQg" },
     "tiktok":    { "enabled": true },
     "snapchat":  { "enabled": true, "mode": "manual" }
   },
