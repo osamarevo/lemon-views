@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-02T17:31:48.603169+03:00",
+ "updated": "2026-12-02T17:41:59.077812+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 98500,
+ "total": 98696,
  "platforms": {
-  "instagram": 74837,
-  "tiktok": 23663,
+  "instagram": 75031,
+  "tiktok": 23665,
   "youtube": 0
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-02T17:31:48.603169+03:00"
+   "at": "2026-12-02T17:41:59.077812+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-02T17:31:48.603169+03:00"
+   "at": "2026-12-02T17:41:59.077812+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-02T17:31:48.603169+03:00"
+   "at": "2026-12-02T17:41:59.077812+03:00"
   }
  },
  "history": [
@@ -42,7 +42,7 @@
   },
   {
    "date": "2026-12-02",
-   "total": 98500
+   "total": 98696
   }
  ],
  "top": [
@@ -51,7 +51,7 @@
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 51914
+   "views": 52063
   },
   {
    "platform": "tiktok",
@@ -65,14 +65,14 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 18127
+   "views": 18156
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "lemonproductionss",
    "url": "https://www.instagram.com/reel/DgVY_z4t03Y/",
-   "views": 2375
+   "views": 2379
   },
   {
    "platform": "instagram",
@@ -86,7 +86,7 @@
    "type": "reel",
    "title": "نزلنا معرض ‪@nexustechkw‬ وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أح",
    "url": "https://www.instagram.com/reel/DgcjRljiqX9/",
-   "views": 407
+   "views": 419
   },
   {
    "platform": "instagram",
