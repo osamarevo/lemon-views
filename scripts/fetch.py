@@ -5,7 +5,7 @@ Runs hourly on GitHub Actions. Uses only the standard library.
 Secrets come from environment variables (GitHub repository secrets):
 
   IG_ACCESS_TOKEN (IG_USER_ID optional)        Instagram (Graph API)
-  YT_API_KEY, YT_CHANNEL_ID                    YouTube Data API v3
+  YT_API_KEY (channel in config.json)          YouTube Data API v3
   TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET,
   TIKTOK_REFRESH_TOKEN                         TikTok Display API
 
@@ -157,12 +157,17 @@ def fetch_instagram(cfg, start):
 
 # ---------------------------------------------------------------- YouTube
 def fetch_youtube(cfg, start):
-    key, channel = os.environ.get("YT_API_KEY"), os.environ.get("YT_CHANNEL_ID")
+    key = (os.environ.get("YT_API_KEY") or "").strip()
+    channel = (os.environ.get("YT_CHANNEL_ID") or cfg.get("channel") or "").strip()
     if not key or not channel:
-        raise RuntimeError("YT_API_KEY / YT_CHANNEL_ID not set")
+        raise RuntimeError("YT_API_KEY secret or youtube channel not set")
     api = "https://www.googleapis.com/youtube/v3/"
+    who = {"forHandle": channel} if channel.startswith("@") else {"id": channel}
     ch = http(api + "channels?" + urllib.parse.urlencode(
-        {"part": "contentDetails", "id": channel, "key": key}))
+        dict(who, part="contentDetails,snippet", key=key)))
+    if not ch.get("items"):
+        raise RuntimeError("youtube channel not found: " + channel)
+    print("youtube: using channel", ch["items"][0]["snippet"]["title"])
     uploads = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
 
     ids, token = [], None
