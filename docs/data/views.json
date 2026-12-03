@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-03T10:09:58.306271+03:00",
+ "updated": "2026-12-03T10:20:09.345795+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 218615,
+ "total": 218765,
  "platforms": {
-  "instagram": 88860,
-  "tiktok": 128731,
+  "instagram": 88995,
+  "tiktok": 128746,
   "youtube": 1024
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-03T10:09:58.306271+03:00"
+   "at": "2026-12-03T10:20:09.345795+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-03T10:09:58.306271+03:00"
+   "at": "2026-12-03T10:20:09.345795+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-03T10:09:58.306271+03:00"
+   "at": "2026-12-03T10:20:09.345795+03:00"
   }
  },
  "history": [
@@ -46,7 +46,7 @@
   },
   {
    "date": "2026-12-03",
-   "total": 218615
+   "total": 218765
   }
  ],
  "top": [
@@ -55,14 +55,14 @@
    "type": "video",
    "title": "خبر عاجل: فريق ليمون استديو قرر يغير المعادلة ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7713299797184400658?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 83930
+   "views": 83945
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 63003
+   "views": 63121
   },
   {
    "platform": "tiktok",
@@ -76,7 +76,7 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 20049
+   "views": 20057
   },
   {
    "platform": "tiktok",
@@ -90,21 +90,21 @@
    "type": "reel",
    "title": "lemonproductionss",
    "url": "https://www.instagram.com/reel/DgVY_z4t03Y/",
-   "views": 2683
+   "views": 2690
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "عاجل من ليمون برودكشن، الفريق قرر يبيع مشاهدات حقيقية!",
    "url": "https://www.instagram.com/reel/DgQPvM2i1E1/",
-   "views": 1152
+   "views": 1153
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "نزلنا معرض ‪@nexustechkw‬ وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أح",
    "url": "https://www.instagram.com/reel/DgcjRljiqX9/",
-   "views": 991
+   "views": 992
   }
  ]
 }
