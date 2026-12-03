@@ -292,6 +292,12 @@ def main():
             "manual": True,
         }
 
+    # Title corrections from config.json ("title_overrides": {"platform:id": "title"}),
+    # for when a platform keeps returning an old caption after it was edited.
+    for k, t in cfg.get("title_overrides", {}).items():
+        if k in store["posts"]:
+            store["posts"][k]["title"] = t
+
     posts = [p for p in store["posts"].values()
              if parse_time(p["published"] if "T" in p["published"] else p["published"] + "T00:00:00+03:00") >= start]
     total = sum(p["views"] for p in posts)
