@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-03T11:21:17.676188+03:00",
+ "updated": "2026-12-03T11:31:26.484961+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 219819,
+ "total": 219991,
  "platforms": {
-  "instagram": 89940,
-  "tiktok": 128836,
+  "instagram": 90088,
+  "tiktok": 128860,
   "youtube": 1043
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-03T11:21:17.676188+03:00"
+   "at": "2026-12-03T11:31:26.484961+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-03T11:21:17.676188+03:00"
+   "at": "2026-12-03T11:31:26.484961+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-03T11:21:17.676188+03:00"
+   "at": "2026-12-03T11:31:26.484961+03:00"
   }
  },
  "history": [
@@ -46,7 +46,7 @@
   },
   {
    "date": "2026-12-03",
-   "total": 219819
+   "total": 219991
   }
  ],
  "top": [
@@ -55,42 +55,42 @@
    "type": "video",
    "title": "خبر عاجل: فريق ليمون استديو قرر يغير المعادلة ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7713299797184400658?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 84021
+   "views": 84043
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 63925
+   "views": 64052
   },
   {
    "platform": "tiktok",
    "type": "video",
    "title": "بدك مليوم مشاهده  شوف الفديو  #مليون#فيو#لايك#كومنت ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7712842833593470260?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 32319
+   "views": 32320
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 20169
+   "views": 20186
   },
   {
    "platform": "tiktok",
    "type": "video",
    "title": "تخيل انك تدفع فلوس وتعمل فيديوهات وما تجيب اي نتيجة، احنا في ليمون غيرنا المعادلة وبنعطيك ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714353038445563143?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 12049
+   "views": 12050
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "lemonproductionss",
    "url": "https://www.instagram.com/reel/DgVY_z4t03Y/",
-   "views": 2703
+   "views": 2707
   },
   {
    "platform": "instagram",
