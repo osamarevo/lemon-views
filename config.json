@@ -12,5 +12,8 @@
     "tiktok":    { "enabled": true },
     "snapchat":  { "enabled": true, "mode": "manual" }
   },
-  "top_posts": 8
+  "top_posts": 8,
+  "title_overrides": {
+    "tiktok:7712842833593470260": "بدك مليون مشاهدة شوف الفيديو #مليون#فيو#لايك#كومنت"
+  }
 }
