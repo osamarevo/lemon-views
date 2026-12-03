@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-03T05:14:57.105129+03:00",
+ "updated": "2026-12-03T05:25:06.322207+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 214698,
+ "total": 214751,
  "platforms": {
-  "instagram": 85271,
-  "tiktok": 128422,
-  "youtube": 1005
+  "instagram": 85318,
+  "tiktok": 128429,
+  "youtube": 1004
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-03T05:14:57.105129+03:00"
+   "at": "2026-12-03T05:25:06.322207+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-03T05:14:57.105129+03:00"
+   "at": "2026-12-03T05:25:06.322207+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-03T05:14:57.105129+03:00"
+   "at": "2026-12-03T05:25:06.322207+03:00"
   }
  },
  "history": [
@@ -46,7 +46,7 @@
   },
   {
    "date": "2026-12-03",
-   "total": 214698
+   "total": 214751
   }
  ],
  "top": [
@@ -55,21 +55,21 @@
    "type": "video",
    "title": "خبر عاجل: فريق ليمون استديو قرر يغير المعادلة ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7713299797184400658?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 83733
+   "views": 83736
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 59950
+   "views": 59996
   },
   {
    "platform": "tiktok",
    "type": "video",
    "title": "بدك مليوم مشاهده  شوف الفديو  #مليون#فيو#لايك#كومنت ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7712842833593470260?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 32284
+   "views": 32285
   },
   {
    "platform": "instagram",
@@ -83,14 +83,14 @@
    "type": "video",
    "title": "تخيل انك تدفع فلوس وتعمل فيديوهات وما تجيب اي نتيجة، احنا في ليمون غيرنا المعادلة وبنعطيك ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714353038445563143?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 11988
+   "views": 11990
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "lemonproductionss",
    "url": "https://www.instagram.com/reel/DgVY_z4t03Y/",
-   "views": 2616
+   "views": 2617
   },
   {
    "platform": "instagram",
