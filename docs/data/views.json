@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-03T07:06:39.972076+03:00",
+ "updated": "2026-12-03T07:16:53.349714+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 215898,
+ "total": 216087,
  "platforms": {
-  "instagram": 86363,
-  "tiktok": 128529,
+  "instagram": 86540,
+  "tiktok": 128541,
   "youtube": 1006
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-03T07:06:39.972076+03:00"
+   "at": "2026-12-03T07:16:53.349714+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-03T07:06:39.972076+03:00"
+   "at": "2026-12-03T07:16:53.349714+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-03T07:06:39.972076+03:00"
+   "at": "2026-12-03T07:16:53.349714+03:00"
   }
  },
  "history": [
@@ -46,7 +46,7 @@
   },
   {
    "date": "2026-12-03",
-   "total": 215898
+   "total": 216087
   }
  ],
  "top": [
@@ -55,14 +55,14 @@
    "type": "video",
    "title": "خبر عاجل: فريق ليمون استديو قرر يغير المعادلة ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7713299797184400658?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 83780
+   "views": 83790
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 60896
+   "views": 61045
   },
   {
    "platform": "tiktok",
@@ -76,35 +76,35 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 19764
+   "views": 19786
   },
   {
    "platform": "tiktok",
    "type": "video",
    "title": "تخيل انك تدفع فلوس وتعمل فيديوهات وما تجيب اي نتيجة، احنا في ليمون غيرنا المعادلة وبنعطيك ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714353038445563143?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 12013
+   "views": 12014
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "lemonproductionss",
    "url": "https://www.instagram.com/reel/DgVY_z4t03Y/",
-   "views": 2639
+   "views": 2641
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "عاجل من ليمون برودكشن، الفريق قرر يبيع مشاهدات حقيقية!",
    "url": "https://www.instagram.com/reel/DgQPvM2i1E1/",
-   "views": 1140
+   "views": 1141
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "نزلنا معرض ‪@nexustechkw‬ وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أح",
    "url": "https://www.instagram.com/reel/DgcjRljiqX9/",
-   "views": 951
+   "views": 954
   }
  ]
 }
