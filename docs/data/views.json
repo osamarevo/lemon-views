@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-03T09:08:35.373561+03:00",
+ "updated": "2026-12-03T09:08:54.416191+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 217691,
+ "total": 217711,
  "platforms": {
-  "instagram": 88024,
+  "instagram": 88026,
   "tiktok": 128661,
-  "youtube": 1006
+  "youtube": 1024
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-03T09:08:35.373561+03:00"
+   "at": "2026-12-03T09:08:54.416191+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-03T09:08:35.373561+03:00"
+   "at": "2026-12-03T09:08:54.416191+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-03T09:08:35.373561+03:00"
+   "at": "2026-12-03T09:08:54.416191+03:00"
   }
  },
  "history": [
@@ -46,7 +46,7 @@
   },
   {
    "date": "2026-12-03",
-   "total": 217691
+   "total": 217711
   }
  ],
  "top": [
@@ -62,7 +62,7 @@
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 62315
+   "views": 62316
   },
   {
    "platform": "tiktok",
@@ -104,7 +104,7 @@
    "type": "reel",
    "title": "نزلنا معرض ‪@nexustechkw‬ وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أح",
    "url": "https://www.instagram.com/reel/DgcjRljiqX9/",
-   "views": 976
+   "views": 977
   }
  ]
 }
