@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-03T12:02:06.770642+03:00",
+ "updated": "2026-12-03T12:12:17.990311+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 220433,
+ "total": 220571,
  "platforms": {
-  "instagram": 90482,
-  "tiktok": 128908,
+  "instagram": 90601,
+  "tiktok": 128927,
   "youtube": 1043
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-03T12:02:06.770642+03:00"
+   "at": "2026-12-03T12:12:17.990311+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-03T12:02:06.770642+03:00"
+   "at": "2026-12-03T12:12:17.990311+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-03T12:02:06.770642+03:00"
+   "at": "2026-12-03T12:12:17.990311+03:00"
   }
  },
  "history": [
@@ -46,7 +46,7 @@
   },
   {
    "date": "2026-12-03",
-   "total": 220433
+   "total": 220571
   }
  ],
  "top": [
@@ -55,14 +55,14 @@
    "type": "video",
    "title": "خبر عاجل: فريق ليمون استديو قرر يغير المعادلة ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7713299797184400658?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 84085
+   "views": 84104
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 64366
+   "views": 64453
   },
   {
    "platform": "tiktok",
@@ -76,7 +76,7 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 20255
+   "views": 20282
   },
   {
    "platform": "tiktok",
@@ -90,7 +90,7 @@
    "type": "reel",
    "title": "lemonproductionss",
    "url": "https://www.instagram.com/reel/DgVY_z4t03Y/",
-   "views": 2714
+   "views": 2716
   },
   {
    "platform": "instagram",
@@ -104,7 +104,7 @@
    "type": "reel",
    "title": "نزلنا معرض ‪@nexustechkw‬ وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أح",
    "url": "https://www.instagram.com/reel/DgcjRljiqX9/",
-   "views": 1008
+   "views": 1010
   }
  ]
 }
