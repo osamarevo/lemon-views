@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-03T08:07:37.225484+03:00",
+ "updated": "2026-12-03T08:17:45.726807+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 216883,
+ "total": 217007,
  "platforms": {
-  "instagram": 87255,
-  "tiktok": 128604,
-  "youtube": 1024
+  "instagram": 87385,
+  "tiktok": 128616,
+  "youtube": 1006
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-03T08:07:37.225484+03:00"
+   "at": "2026-12-03T08:17:45.726807+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-03T08:07:37.225484+03:00"
+   "at": "2026-12-03T08:17:45.726807+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-03T08:07:37.225484+03:00"
+   "at": "2026-12-03T08:17:45.726807+03:00"
   }
  },
  "history": [
@@ -46,7 +46,7 @@
   },
   {
    "date": "2026-12-03",
-   "total": 216883
+   "total": 217007
   }
  ],
  "top": [
@@ -55,14 +55,14 @@
    "type": "video",
    "title": "خبر عاجل: فريق ليمون استديو قرر يغير المعادلة ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7713299797184400658?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 83831
+   "views": 83841
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 61662
+   "views": 61775
   },
   {
    "platform": "tiktok",
@@ -76,14 +76,14 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 19861
+   "views": 19877
   },
   {
    "platform": "tiktok",
    "type": "video",
    "title": "تخيل انك تدفع فلوس وتعمل فيديوهات وما تجيب اي نتيجة، احنا في ليمون غيرنا المعادلة وبنعطيك ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714353038445563143?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 12025
+   "views": 12027
   },
   {
    "platform": "instagram",
@@ -97,7 +97,7 @@
    "type": "reel",
    "title": "عاجل من ليمون برودكشن، الفريق قرر يبيع مشاهدات حقيقية!",
    "url": "https://www.instagram.com/reel/DgQPvM2i1E1/",
-   "views": 1145
+   "views": 1146
   },
   {
    "platform": "instagram",
