@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-04T13:52:09.644485+03:00",
+ "updated": "2026-12-04T14:02:20.895189+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 386595,
+ "total": 387557,
  "platforms": {
-  "instagram": 111665,
-  "tiktok": 273210,
-  "youtube": 1720
+  "instagram": 111874,
+  "tiktok": 273959,
+  "youtube": 1724
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-04T13:52:09.644485+03:00"
+   "at": "2026-12-04T14:02:20.895189+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-04T13:52:09.644485+03:00"
+   "at": "2026-12-04T14:02:20.895189+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-04T13:52:09.644485+03:00"
+   "at": "2026-12-04T14:02:20.895189+03:00"
   }
  },
  "history": [
@@ -50,7 +50,7 @@
   },
   {
    "date": "2026-12-04",
-   "total": 386595
+   "total": 387557
   }
  ],
  "top": [
@@ -59,7 +59,7 @@
    "type": "video",
    "title": "نزلنا معرض Nexus وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أحد يضمن ال",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714694558071786760?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 87512
+   "views": 87992
   },
   {
    "platform": "tiktok",
@@ -73,42 +73,42 @@
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 79364
+   "views": 79527
   },
   {
    "platform": "tiktok",
    "type": "video",
    "title": "بدك مليون مشاهدة شوف الفيديو #مليون#فيو#لايك#كومنت",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7712842833593470260?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 65778
+   "views": 65943
   },
   {
    "platform": "tiktok",
    "type": "video",
    "title": "تخيل انك تدفع فلوس وتعمل فيديوهات وما تجيب اي نتيجة، احنا في ليمون غيرنا المعادلة وبنعطيك ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714353038445563143?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 27071
+   "views": 27152
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 24307
+   "views": 24349
   },
   {
    "platform": "tiktok",
    "type": "video",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة المحتوى واستقطاب جمهور وسبونسر وم",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7715016741964827922?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 7684
+   "views": 7707
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "lemonproductionss",
    "url": "https://www.instagram.com/reel/DgVY_z4t03Y/",
-   "views": 3593
+   "views": 3597
   }
  ]
 }
