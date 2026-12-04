@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-04T09:45:11.014693+03:00",
+ "updated": "2026-12-04T09:45:39.128937+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 366615,
+ "total": 366634,
  "platforms": {
-  "instagram": 106045,
-  "tiktok": 258856,
-  "youtube": 1714
+  "instagram": 106060,
+  "tiktok": 258859,
+  "youtube": 1715
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-04T09:45:11.014693+03:00"
+   "at": "2026-12-04T09:45:39.128937+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-04T09:45:11.014693+03:00"
+   "at": "2026-12-04T09:45:39.128937+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-04T09:45:11.014693+03:00"
+   "at": "2026-12-04T09:45:39.128937+03:00"
   }
  },
  "history": [
@@ -50,7 +50,7 @@
   },
   {
    "date": "2026-12-04",
-   "total": 366615
+   "total": 366634
   }
  ],
  "top": [
@@ -66,14 +66,14 @@
    "type": "video",
    "title": "نزلنا معرض Nexus وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أحد يضمن ال",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714694558071786760?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 80124
+   "views": 80125
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 75021
+   "views": 75035
   },
   {
    "platform": "tiktok",
@@ -87,14 +87,14 @@
    "type": "video",
    "title": "تخيل انك تدفع فلوس وتعمل فيديوهات وما تجيب اي نتيجة، احنا في ليمون غيرنا المعادلة وبنعطيك ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714353038445563143?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 25490
+   "views": 25492
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 23475
+   "views": 23476
   },
   {
    "platform": "tiktok",
