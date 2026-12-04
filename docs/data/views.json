@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-05T00:23:36.090273+03:00",
+ "updated": "2026-12-05T00:33:43.485448+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 438528,
+ "total": 438565,
  "platforms": {
-  "instagram": 122454,
-  "tiktok": 313294,
-  "youtube": 2780
+  "instagram": 122457,
+  "tiktok": 313319,
+  "youtube": 2789
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-05T00:23:36.090273+03:00"
+   "at": "2026-12-05T00:33:43.485448+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-05T00:23:36.090273+03:00"
+   "at": "2026-12-05T00:33:43.485448+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-05T00:23:36.090273+03:00"
+   "at": "2026-12-05T00:33:43.485448+03:00"
   }
  },
  "history": [
@@ -54,7 +54,7 @@
   },
   {
    "date": "2026-12-05",
-   "total": 438528
+   "total": 438565
   }
  ],
  "top": [
@@ -63,14 +63,14 @@
    "type": "video",
    "title": "نزلنا معرض Nexus وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أحد يضمن ال",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714694558071786760?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 110555
+   "views": 110575
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 87803
+   "views": 87805
   },
   {
    "platform": "tiktok",
@@ -84,7 +84,7 @@
    "type": "video",
    "title": "بدك مليون مشاهدة شوف الفيديو #مليون#فيو#لايك#كومنت",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7712842833593470260?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 76348
+   "views": 76353
   },
   {
    "platform": "tiktok",
