@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-05T19:53:22.425051+03:00",
+ "updated": "2026-12-05T20:03:29.444270+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 439674,
+ "total": 439675,
  "platforms": {
   "instagram": 122676,
-  "tiktok": 314195,
+  "tiktok": 314196,
   "youtube": 2803
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-05T19:53:22.425051+03:00"
+   "at": "2026-12-05T20:03:29.444270+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-05T19:53:22.425051+03:00"
+   "at": "2026-12-05T20:03:29.444270+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-05T19:53:22.425051+03:00"
+   "at": "2026-12-05T20:03:29.444270+03:00"
   }
  },
  "history": [
@@ -54,7 +54,7 @@
   },
   {
    "date": "2026-12-05",
-   "total": 439674
+   "total": 439675
   }
  ],
  "top": [
@@ -105,7 +105,7 @@
    "type": "video",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة المحتوى واستقطاب جمهور وسبونسر وم",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7715016741964827922?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 10171
+   "views": 10172
   },
   {
    "platform": "instagram",
