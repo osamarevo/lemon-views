@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-05T19:02:40.461921+03:00",
+ "updated": "2026-12-05T19:12:47.407776+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 439635,
+ "total": 439640,
  "platforms": {
   "instagram": 122665,
-  "tiktok": 314167,
+  "tiktok": 314172,
   "youtube": 2803
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-05T19:02:40.461921+03:00"
+   "at": "2026-12-05T19:12:47.407776+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-05T19:02:40.461921+03:00"
+   "at": "2026-12-05T19:12:47.407776+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-05T19:02:40.461921+03:00"
+   "at": "2026-12-05T19:12:47.407776+03:00"
   }
  },
  "history": [
@@ -54,7 +54,7 @@
   },
   {
    "date": "2026-12-05",
-   "total": 439635
+   "total": 439640
   }
  ],
  "top": [
@@ -63,7 +63,7 @@
    "type": "video",
    "title": "نزلنا معرض Nexus وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أحد يضمن ال",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714694558071786760?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 111205
+   "views": 111208
   },
   {
    "platform": "instagram",
