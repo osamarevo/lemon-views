@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-07T11:36:56.240351+03:00",
+ "updated": "2026-12-07T11:37:17.954488+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 493122,
+ "total": 493129,
  "platforms": {
-  "instagram": 137349,
-  "tiktok": 352922,
+  "instagram": 137350,
+  "tiktok": 352928,
   "youtube": 2851
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-07T11:36:56.240351+03:00"
+   "at": "2026-12-07T11:37:17.954488+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-07T11:36:56.240351+03:00"
+   "at": "2026-12-07T11:37:17.954488+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-07T11:36:56.240351+03:00"
+   "at": "2026-12-07T11:37:17.954488+03:00"
   }
  },
  "history": [
@@ -62,7 +62,7 @@
   },
   {
    "date": "2026-12-07",
-   "total": 493122
+   "total": 493129
   }
  ],
  "top": [
@@ -99,21 +99,21 @@
    "type": "video",
    "title": "تخيل انك تدفع فلوس وتعمل فيديوهات وما تجيب اي نتيجة، احنا في ليمون غيرنا المعادلة وبنعطيك ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714353038445563143?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 39483
+   "views": 39485
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 30842
+   "views": 30843
   },
   {
    "platform": "tiktok",
    "type": "video",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة المحتوى واستقطاب جمهور وسبونسر وم",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7715016741964827922?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 20373
+   "views": 20377
   },
   {
    "platform": "instagram",
