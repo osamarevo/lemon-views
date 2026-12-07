@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-08T02:24:55.470589+03:00",
+ "updated": "2026-12-08T02:25:19.833999+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 536545,
+ "total": 536519,
  "platforms": {
-  "instagram": 147541,
+  "instagram": 147547,
   "tiktok": 385078,
-  "youtube": 3926
+  "youtube": 3894
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-08T02:24:55.470589+03:00"
+   "at": "2026-12-08T02:25:19.833999+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-08T02:24:55.470589+03:00"
+   "at": "2026-12-08T02:25:19.833999+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-08T02:24:55.470589+03:00"
+   "at": "2026-12-08T02:25:19.833999+03:00"
   }
  },
  "history": [
@@ -66,7 +66,7 @@
   },
   {
    "date": "2026-12-08",
-   "total": 536545
+   "total": 536519
   }
  ],
  "top": [
@@ -82,7 +82,7 @@
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 101481
+   "views": 101485
   },
   {
    "platform": "tiktok",
@@ -124,7 +124,7 @@
    "type": "reel",
    "title": "lemonproductionss",
    "url": "https://www.instagram.com/reel/DgVY_z4t03Y/",
-   "views": 4254
+   "views": 4256
   }
  ]
 }
