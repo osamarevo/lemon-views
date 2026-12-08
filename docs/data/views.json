@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-08T20:19:35.508537+03:00",
+ "updated": "2026-12-08T20:29:46.985602+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 560231,
+ "total": 560381,
  "platforms": {
-  "instagram": 171032,
-  "tiktok": 385254,
+  "instagram": 171180,
+  "tiktok": 385256,
   "youtube": 3945
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-08T20:19:35.508537+03:00"
+   "at": "2026-12-08T20:29:46.985602+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-08T20:19:35.508537+03:00"
+   "at": "2026-12-08T20:29:46.985602+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-08T20:19:35.508537+03:00"
+   "at": "2026-12-08T20:29:46.985602+03:00"
   }
  },
  "history": [
@@ -66,7 +66,7 @@
   },
   {
    "date": "2026-12-08",
-   "total": 560231
+   "total": 560381
   }
  ],
  "top": [
@@ -82,7 +82,7 @@
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 106451
+   "views": 106497
   },
   {
    "platform": "tiktok",
@@ -96,7 +96,7 @@
    "type": "video",
    "title": "خبر عاجل: فريق ليمون استديو قرر يغير المعادلة ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7713299797184400658?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 85155
+   "views": 85156
   },
   {
    "platform": "tiktok",
@@ -110,7 +110,7 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 40408
+   "views": 40493
   },
   {
    "platform": "tiktok",
@@ -124,7 +124,7 @@
    "type": "reel",
    "title": "تخيل أن الناس تشوف مشروعك أكثر ما تشوف #أبراج_الكويت 🥳",
    "url": "https://www.instagram.com/reel/Dgp9yajNkFP/",
-   "views": 12084
+   "views": 12095
   }
  ]
 }
