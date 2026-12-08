@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-08T09:14:58.536359+03:00",
+ "updated": "2026-12-08T09:25:12.407146+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 547405,
+ "total": 547518,
  "platforms": {
-  "instagram": 158331,
-  "tiktok": 385143,
-  "youtube": 3931
+  "instagram": 158441,
+  "tiktok": 385144,
+  "youtube": 3933
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-08T09:14:58.536359+03:00"
+   "at": "2026-12-08T09:25:12.407146+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-08T09:14:58.536359+03:00"
+   "at": "2026-12-08T09:25:12.407146+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-08T09:14:58.536359+03:00"
+   "at": "2026-12-08T09:25:12.407146+03:00"
   }
  },
  "history": [
@@ -66,7 +66,7 @@
   },
   {
    "date": "2026-12-08",
-   "total": 547405
+   "total": 547518
   }
  ],
  "top": [
@@ -75,14 +75,14 @@
    "type": "video",
    "title": "نزلنا معرض Nexus وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أحد يضمن ال",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714694558071786760?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 142969
+   "views": 142970
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 103007
+   "views": 103081
   },
   {
    "platform": "tiktok",
@@ -110,7 +110,7 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 34498
+   "views": 34521
   },
   {
    "platform": "tiktok",
@@ -124,7 +124,7 @@
    "type": "reel",
    "title": "تخيل أن الناس تشوف مشروعك أكثر ما تشوف #أبراج_الكويت 🥳",
    "url": "https://www.instagram.com/reel/Dgp9yajNkFP/",
-   "views": 9302
+   "views": 9310
   }
  ]
 }
