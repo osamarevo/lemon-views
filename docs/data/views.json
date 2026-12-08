@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-08T20:50:09.125975+03:00",
+ "updated": "2026-12-08T21:00:20.737503+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 560725,
+ "total": 560872,
  "platforms": {
-  "instagram": 171517,
-  "tiktok": 385263,
+  "instagram": 171662,
+  "tiktok": 385265,
   "youtube": 3945
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-08T20:50:09.125975+03:00"
+   "at": "2026-12-08T21:00:20.737503+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-08T20:50:09.125975+03:00"
+   "at": "2026-12-08T21:00:20.737503+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-08T20:50:09.125975+03:00"
+   "at": "2026-12-08T21:00:20.737503+03:00"
   }
  },
  "history": [
@@ -66,7 +66,7 @@
   },
   {
    "date": "2026-12-08",
-   "total": 560725
+   "total": 560872
   }
  ],
  "top": [
@@ -75,14 +75,14 @@
    "type": "video",
    "title": "نزلنا معرض Nexus وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أحد يضمن ال",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714694558071786760?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 143006
+   "views": 143007
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 106595
+   "views": 106631
   },
   {
    "platform": "tiktok",
@@ -110,7 +110,7 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 40707
+   "views": 40805
   },
   {
    "platform": "tiktok",
@@ -124,7 +124,7 @@
    "type": "reel",
    "title": "تخيل أن الناس تشوف مشروعك أكثر ما تشوف #أبراج_الكويت 🥳",
    "url": "https://www.instagram.com/reel/Dgp9yajNkFP/",
-   "views": 12109
+   "views": 12117
   }
  ]
 }
