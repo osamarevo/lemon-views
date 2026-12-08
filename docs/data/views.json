@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-08T15:23:04.454147+03:00",
+ "updated": "2026-12-08T15:33:16.478579+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 555467,
+ "total": 555685,
  "platforms": {
-  "instagram": 166338,
-  "tiktok": 385192,
+  "instagram": 166549,
+  "tiktok": 385199,
   "youtube": 3937
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-08T15:23:04.454147+03:00"
+   "at": "2026-12-08T15:33:16.478579+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-08T15:23:04.454147+03:00"
+   "at": "2026-12-08T15:33:16.478579+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-08T15:23:04.454147+03:00"
+   "at": "2026-12-08T15:33:16.478579+03:00"
   }
  },
  "history": [
@@ -66,7 +66,7 @@
   },
   {
    "date": "2026-12-08",
-   "total": 555467
+   "total": 555685
   }
  ],
  "top": [
@@ -82,7 +82,7 @@
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 105236
+   "views": 105284
   },
   {
    "platform": "tiktok",
@@ -110,7 +110,7 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 37351
+   "views": 37499
   },
   {
    "platform": "tiktok",
@@ -124,7 +124,7 @@
    "type": "reel",
    "title": "تخيل أن الناس تشوف مشروعك أكثر ما تشوف #أبراج_الكويت 🥳",
    "url": "https://www.instagram.com/reel/Dgp9yajNkFP/",
-   "views": 11908
+   "views": 11913
   }
  ]
 }
