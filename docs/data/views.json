@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-08T09:04:44.522883+03:00",
+ "updated": "2026-12-08T09:14:58.536359+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 547291,
+ "total": 547405,
  "platforms": {
-  "instagram": 158217,
-  "tiktok": 385141,
-  "youtube": 3933
+  "instagram": 158331,
+  "tiktok": 385143,
+  "youtube": 3931
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-08T09:04:44.522883+03:00"
+   "at": "2026-12-08T09:14:58.536359+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-08T09:04:44.522883+03:00"
+   "at": "2026-12-08T09:14:58.536359+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-08T09:04:44.522883+03:00"
+   "at": "2026-12-08T09:14:58.536359+03:00"
   }
  },
  "history": [
@@ -66,7 +66,7 @@
   },
   {
    "date": "2026-12-08",
-   "total": 547291
+   "total": 547405
   }
  ],
  "top": [
@@ -82,7 +82,7 @@
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 102941
+   "views": 103007
   },
   {
    "platform": "tiktok",
@@ -103,28 +103,28 @@
    "type": "video",
    "title": "تخيل انك تدفع فلوس وتعمل فيديوهات وما تجيب اي نتيجة، احنا في ليمون غيرنا المعادلة وبنعطيك ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714353038445563143?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 43022
+   "views": 43023
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 34470
+   "views": 34498
   },
   {
    "platform": "tiktok",
    "type": "video",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة المحتوى واستقطاب جمهور وسبونسر وم",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7715016741964827922?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 21928
+   "views": 21929
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "تخيل أن الناس تشوف مشروعك أكثر ما تشوف #أبراج_الكويت 🥳",
    "url": "https://www.instagram.com/reel/Dgp9yajNkFP/",
-   "views": 9298
+   "views": 9302
   }
  ]
 }
