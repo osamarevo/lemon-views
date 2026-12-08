@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-08T08:23:47.540723+03:00",
+ "updated": "2026-12-08T08:34:02.636033+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 540194,
+ "total": 542195,
  "platforms": {
-  "instagram": 151132,
-  "tiktok": 385131,
+  "instagram": 153131,
+  "tiktok": 385133,
   "youtube": 3931
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-08T08:23:47.540723+03:00"
+   "at": "2026-12-08T08:34:02.636033+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-08T08:23:47.540723+03:00"
+   "at": "2026-12-08T08:34:02.636033+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-08T08:23:47.540723+03:00"
+   "at": "2026-12-08T08:34:02.636033+03:00"
   }
  },
  "history": [
@@ -66,7 +66,7 @@
   },
   {
    "date": "2026-12-08",
-   "total": 540194
+   "total": 542195
   }
  ],
  "top": [
@@ -75,14 +75,14 @@
    "type": "video",
    "title": "نزلنا معرض Nexus وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أحد يضمن ال",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714694558071786760?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 142962
+   "views": 142963
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 102749
+   "views": 102782
   },
   {
    "platform": "tiktok",
@@ -103,14 +103,14 @@
    "type": "video",
    "title": "تخيل انك تدفع فلوس وتعمل فيديوهات وما تجيب اي نتيجة، احنا في ليمون غيرنا المعادلة وبنعطيك ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714353038445563143?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 43021
+   "views": 43022
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 34393
+   "views": 34417
   },
   {
    "platform": "tiktok",
@@ -122,9 +122,9 @@
   {
    "platform": "instagram",
    "type": "reel",
-   "title": "lemonproductionss",
-   "url": "https://www.instagram.com/reel/DgVY_z4t03Y/",
-   "views": 4295
+   "title": "تخيل أن الناس تشوف مشروعك أكثر ما تشوف #أبراج_الكويت 🥳",
+   "url": "https://www.instagram.com/reel/Dgp9yajNkFP/",
+   "views": 4427
   }
  ]
 }
