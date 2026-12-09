@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-09T06:22:06.319688+03:00",
+ "updated": "2026-12-09T06:32:17.305323+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 562186,
+ "total": 562188,
  "platforms": {
-  "instagram": 172793,
-  "tiktok": 385451,
+  "instagram": 172794,
+  "tiktok": 385452,
   "youtube": 3942
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-09T06:22:06.319688+03:00"
+   "at": "2026-12-09T06:32:17.305323+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-09T06:22:06.319688+03:00"
+   "at": "2026-12-09T06:32:17.305323+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-09T06:22:06.319688+03:00"
+   "at": "2026-12-09T06:32:17.305323+03:00"
   }
  },
  "history": [
@@ -70,7 +70,7 @@
   },
   {
    "date": "2026-12-09",
-   "total": 562186
+   "total": 562188
   }
  ],
  "top": [
@@ -79,7 +79,7 @@
    "type": "video",
    "title": "نزلنا معرض Nexus وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أحد يضمن ال",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714694558071786760?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 143016
+   "views": 143017
   },
   {
    "platform": "instagram",
@@ -114,7 +114,7 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 41412
+   "views": 41413
   },
   {
    "platform": "tiktok",
