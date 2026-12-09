@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-09T11:17:54.971548+03:00",
+ "updated": "2026-12-09T11:28:04.191896+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 562325,
+ "total": 562275,
  "platforms": {
-  "instagram": 172821,
-  "tiktok": 385503,
-  "youtube": 4001
+  "instagram": 172823,
+  "tiktok": 385509,
+  "youtube": 3943
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-09T11:17:54.971548+03:00"
+   "at": "2026-12-09T11:28:04.191896+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-09T11:17:54.971548+03:00"
+   "at": "2026-12-09T11:28:04.191896+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-09T11:17:54.971548+03:00"
+   "at": "2026-12-09T11:28:04.191896+03:00"
   }
  },
  "history": [
@@ -70,7 +70,7 @@
   },
   {
    "date": "2026-12-09",
-   "total": 562325
+   "total": 562275
   }
  ],
  "top": [
@@ -100,7 +100,7 @@
    "type": "video",
    "title": "خبر عاجل: فريق ليمون استديو قرر يغير المعادلة ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7713299797184400658?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 85157
+   "views": 85158
   },
   {
    "platform": "tiktok",
