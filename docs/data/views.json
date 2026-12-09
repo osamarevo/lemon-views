@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-09T13:30:41.436491+03:00",
+ "updated": "2026-12-09T13:40:51.152526+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 562402,
+ "total": 562418,
  "platforms": {
-  "instagram": 172850,
-  "tiktok": 385536,
-  "youtube": 4016
+  "instagram": 172852,
+  "tiktok": 385548,
+  "youtube": 4018
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-09T13:30:41.436491+03:00"
+   "at": "2026-12-09T13:40:51.152526+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-09T13:30:41.436491+03:00"
+   "at": "2026-12-09T13:40:51.152526+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-09T13:30:41.436491+03:00"
+   "at": "2026-12-09T13:40:51.152526+03:00"
   }
  },
  "history": [
@@ -70,7 +70,7 @@
   },
   {
    "date": "2026-12-09",
-   "total": 562402
+   "total": 562418
   }
  ],
  "top": [
@@ -93,14 +93,14 @@
    "type": "video",
    "title": "بدك مليون مشاهدة شوف الفيديو #مليون#فيو#لايك#كومنت",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7712842833593470260?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 91641
+   "views": 91644
   },
   {
    "platform": "tiktok",
    "type": "video",
    "title": "خبر عاجل: فريق ليمون استديو قرر يغير المعادلة ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7713299797184400658?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 85158
+   "views": 85160
   },
   {
    "platform": "tiktok",
@@ -128,7 +128,7 @@
    "type": "reel",
    "title": "تخيل أن الناس تشوف مشروعك أكثر ما تشوف #أبراج_الكويت 🥳",
    "url": "https://www.instagram.com/reel/Dgp9yajNkFP/",
-   "views": 12207
+   "views": 12209
   }
  ]
 }
