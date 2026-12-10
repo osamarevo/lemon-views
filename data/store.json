@@ -313,7 +313,7 @@
    "title": "كيف نقدر نضمن المشاهدات! من خلال جودة عملنا وفهمنا للسوشال ميديا والتزامنا، مو مصدق شوف وص",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7715773178882346258?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-05T11:00:52+00:00",
-   "views": 146
+   "views": 147
   },
   "instagram:18005600067030274": {
    "key": "instagram:18005600067030274",
@@ -449,6 +449,15 @@
    "url": "https://www.instagram.com/stories/lemonproductionss/4048409669431230743",
    "published": "2026-12-09T14:54:08+0000",
    "views": 103
+  },
+  "tiktok:7717633894786419975": {
+   "key": "tiktok:7717633894786419975",
+   "platform": "tiktok",
+   "type": "video",
+   "title": "الابداع لعبتنا والجوده ملعبنا ....",
+   "url": "https://www.tiktok.com/@lemonproductuionss/video/7717633894786419975?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
+   "published": "2026-12-10T11:21:18+00:00",
+   "views": 0
   }
  },
  "history": {
@@ -463,24 +472,24 @@
   "2026-12-07": 534790,
   "2026-12-08": 562039,
   "2026-12-09": 572355,
-  "2026-12-10": 576587
+  "2026-12-10": 576588
  },
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-10T14:12:06.292382+03:00",
+   "at": "2026-12-10T14:22:09.934431+03:00",
    "error": "no Instagram account linked to the pages this token can see",
    "last_ok": "2026-12-10T11:40:51.370406+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-10T14:12:06.292382+03:00",
+   "at": "2026-12-10T14:22:09.934431+03:00",
    "posts": 5
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-10T14:12:06.292382+03:00",
-   "posts": 12
+   "at": "2026-12-10T14:22:09.934431+03:00",
+   "posts": 13
   }
  }
 }
