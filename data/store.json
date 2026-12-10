@@ -394,7 +394,7 @@
    "title": "كم واحد يزور أبراج #الكويت #تسويق",
    "url": "https://www.youtube.com/shorts/51UZwQ22xD8",
    "published": "2026-12-07T18:04:29Z",
-   "views": 1132
+   "views": 1133
   },
   "instagram:18118950368153588": {
    "key": "instagram:18118950368153588",
@@ -457,7 +457,7 @@
    "title": "الابداع لعبتنا والجوده ملعبنا ....",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7717633894786419975?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-10T11:21:18+00:00",
-   "views": 55
+   "views": 56
   }
  },
  "history": {
@@ -472,23 +472,23 @@
   "2026-12-07": 534790,
   "2026-12-08": 562039,
   "2026-12-09": 572355,
-  "2026-12-10": 576666
+  "2026-12-10": 576668
  },
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-10T19:34:14.896950+03:00",
+   "at": "2026-12-10T19:44:18.344751+03:00",
    "error": "no Instagram account linked to the pages this token can see",
    "last_ok": "2026-12-10T11:40:51.370406+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-10T19:34:14.896950+03:00",
+   "at": "2026-12-10T19:44:18.344751+03:00",
    "posts": 5
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-10T19:34:14.896950+03:00",
+   "at": "2026-12-10T19:44:18.344751+03:00",
    "posts": 13
   }
  }
