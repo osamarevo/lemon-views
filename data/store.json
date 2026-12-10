@@ -457,7 +457,7 @@
    "title": "الابداع لعبتنا والجوده ملعبنا ....",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7717633894786419975?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-10T11:21:18+00:00",
-   "views": 84
+   "views": 85
   }
  },
  "history": {
@@ -473,23 +473,23 @@
   "2026-12-08": 562039,
   "2026-12-09": 572355,
   "2026-12-10": 576694,
-  "2026-12-11": 576705
+  "2026-12-11": 576706
  },
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-11T02:26:48.341836+03:00",
+   "at": "2026-12-11T02:36:51.569732+03:00",
    "error": "no Instagram account linked to the pages this token can see",
    "last_ok": "2026-12-10T11:40:51.370406+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-11T02:26:48.341836+03:00",
+   "at": "2026-12-11T02:36:51.569732+03:00",
    "posts": 5
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-11T02:26:48.341836+03:00",
+   "at": "2026-12-11T02:36:51.569732+03:00",
    "posts": 13
   }
  }
