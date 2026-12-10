@@ -412,7 +412,7 @@
    "title": "الاكل من عندهم .  الجو من عندنا .   صورنا  Better Diner مثل مالازم ينشاف :قبل ماتذوقه ، تح",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7716906804147473670?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-08T12:19:48+00:00",
-   "views": 112
+   "views": 113
   },
   "tiktok:7717001609468759314": {
    "key": "tiktok:7717001609468759314",
@@ -457,7 +457,7 @@
    "title": "الابداع لعبتنا والجوده ملعبنا ....",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7717633894786419975?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-10T11:21:18+00:00",
-   "views": 29
+   "views": 32
   }
  },
  "history": {
@@ -472,23 +472,23 @@
   "2026-12-07": 534790,
   "2026-12-08": 562039,
   "2026-12-09": 572355,
-  "2026-12-10": 576632
+  "2026-12-10": 576636
  },
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-10T17:13:09.963403+03:00",
+   "at": "2026-12-10T17:23:13.897789+03:00",
    "error": "no Instagram account linked to the pages this token can see",
    "last_ok": "2026-12-10T11:40:51.370406+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-10T17:13:09.963403+03:00",
+   "at": "2026-12-10T17:23:13.897789+03:00",
    "posts": 5
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-10T17:13:09.963403+03:00",
+   "at": "2026-12-10T17:23:13.897789+03:00",
    "posts": 13
   }
  }
