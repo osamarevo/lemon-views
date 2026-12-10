@@ -421,7 +421,7 @@
    "title": "تخيل ان الناس تشوف مشروعك اكثر ماتشوف ابراج الكويت  تواصل معنا اللحين عشان تعرف التفاصيل ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7717001609468759314?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-08T18:27:40+00:00",
-   "views": 125
+   "views": 127
   },
   "tiktok:7717176350288792850": {
    "key": "tiktok:7717176350288792850",
@@ -457,7 +457,7 @@
    "title": "الابداع لعبتنا والجوده ملعبنا ....",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7717633894786419975?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-10T11:21:18+00:00",
-   "views": 42
+   "views": 43
   }
  },
  "history": {
@@ -472,23 +472,23 @@
   "2026-12-07": 534790,
   "2026-12-08": 562039,
   "2026-12-09": 572355,
-  "2026-12-10": 576650
+  "2026-12-10": 576653
  },
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-10T18:23:34.508388+03:00",
+   "at": "2026-12-10T18:33:37.728920+03:00",
    "error": "no Instagram account linked to the pages this token can see",
    "last_ok": "2026-12-10T11:40:51.370406+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-10T18:23:34.508388+03:00",
+   "at": "2026-12-10T18:33:37.728920+03:00",
    "posts": 5
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-10T18:23:34.508388+03:00",
+   "at": "2026-12-10T18:33:37.728920+03:00",
    "posts": 13
   }
  }
