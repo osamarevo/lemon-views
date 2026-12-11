@@ -124,7 +124,7 @@
    "title": "تخيل انك تدفع فلوس وتعمل فيديوهات وما تجيب اي نتيجة، احنا في ليمون غيرنا المعادلة وبنعطيك ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714353038445563143?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-01T15:09:50+00:00",
-   "views": 43031
+   "views": 43032
   },
   "instagram:17915826264484685": {
    "key": "instagram:17915826264484685",
@@ -142,7 +142,7 @@
    "title": "نزلنا معرض Nexus وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أحد يضمن ال",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714694558071786760?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-02T13:15:10+00:00",
-   "views": 143037
+   "views": 143038
   },
   "instagram:18045500204843195": {
    "key": "instagram:18045500204843195",
@@ -457,7 +457,7 @@
    "title": "الابداع لعبتنا والجوده ملعبنا ....",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7717633894786419975?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-10T11:21:18+00:00",
-   "views": 95
+   "views": 96
   }
  },
  "history": {
@@ -473,23 +473,23 @@
   "2026-12-08": 562039,
   "2026-12-09": 572355,
   "2026-12-10": 576694,
-  "2026-12-11": 576722
+  "2026-12-11": 576725
  },
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-11T12:00:19.770014+03:00",
+   "at": "2026-12-11T12:10:22.464877+03:00",
    "error": "no Instagram account linked to the pages this token can see",
    "last_ok": "2026-12-10T11:40:51.370406+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-11T12:00:19.770014+03:00",
+   "at": "2026-12-11T12:10:22.464877+03:00",
    "posts": 5
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-11T12:00:19.770014+03:00",
+   "at": "2026-12-11T12:10:22.464877+03:00",
    "posts": 13
   }
  }
