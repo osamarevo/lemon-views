@@ -313,7 +313,7 @@
    "title": "كيف نقدر نضمن المشاهدات! من خلال جودة عملنا وفهمنا للسوشال ميديا والتزامنا، مو مصدق شوف وص",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7715773178882346258?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-05T11:00:52+00:00",
-   "views": 147
+   "views": 148
   },
   "instagram:18005600067030274": {
    "key": "instagram:18005600067030274",
@@ -458,6 +458,15 @@
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7717633894786419975?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-10T11:21:18+00:00",
    "views": 99
+  },
+  "tiktok:7718023731200740616": {
+   "key": "tiktok:7718023731200740616",
+   "platform": "tiktok",
+   "type": "video",
+   "title": "منو مايبي نتايج مضمونة ؟ مع ليمون توقيع العقد والوصول للنتايج اسرع حتى من طلب استكانة شاي ",
+   "url": "https://www.tiktok.com/@lemonproductuionss/video/7718023731200740616?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
+   "published": "2026-12-11T12:34:04+00:00",
+   "views": 2
   }
  },
  "history": {
@@ -473,24 +482,24 @@
   "2026-12-08": 562039,
   "2026-12-09": 572355,
   "2026-12-10": 576694,
-  "2026-12-11": 576732
+  "2026-12-11": 576735
  },
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-11T15:31:39.696630+03:00",
+   "at": "2026-12-11T15:41:44.118302+03:00",
    "error": "no Instagram account linked to the pages this token can see",
    "last_ok": "2026-12-10T11:40:51.370406+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-11T15:31:39.696630+03:00",
+   "at": "2026-12-11T15:41:44.118302+03:00",
    "posts": 5
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-11T15:31:39.696630+03:00",
-   "posts": 13
+   "at": "2026-12-11T15:41:44.118302+03:00",
+   "posts": 14
   }
  }
 }
