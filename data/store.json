@@ -97,7 +97,7 @@
    "title": "خبر عاجل: فريق ليمون استديو قرر يغير المعادلة ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7713299797184400658?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-11-28T19:02:50+00:00",
-   "views": 85161
+   "views": 85163
   },
   "tiktok:7712842833593470260": {
    "key": "tiktok:7712842833593470260",
@@ -106,7 +106,7 @@
    "title": "بدك مليون مشاهدة شوف الفيديو #مليون#فيو#لايك#كومنت",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7712842833593470260?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-11-27T13:29:32+00:00",
-   "views": 91651
+   "views": 91652
   },
   "instagram:18365794597220940": {
    "key": "instagram:18365794597220940",
@@ -313,7 +313,7 @@
    "title": "كيف نقدر نضمن المشاهدات! من خلال جودة عملنا وفهمنا للسوشال ميديا والتزامنا، مو مصدق شوف وص",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7715773178882346258?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-05T11:00:52+00:00",
-   "views": 148
+   "views": 149
   },
   "instagram:18005600067030274": {
    "key": "instagram:18005600067030274",
@@ -340,7 +340,7 @@
    "title": "Cinema doesn't  need much light ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7716134731707878664?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-06T10:23:43+00:00",
-   "views": 144
+   "views": 145
   },
   "instagram:18152291695600913": {
    "key": "instagram:18152291695600913",
@@ -466,7 +466,7 @@
    "title": "منو مايبي نتايج مضمونة ؟ مع ليمون توقيع العقد والوصول للنتايج اسرع حتى من طلب استكانة شاي ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7718023731200740616?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-11T12:34:04+00:00",
-   "views": 35
+   "views": 40
   }
  },
  "history": {
@@ -482,23 +482,23 @@
   "2026-12-08": 562039,
   "2026-12-09": 572355,
   "2026-12-10": 576694,
-  "2026-12-11": 576772
+  "2026-12-11": 576782
  },
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-11T19:33:28.905001+03:00",
+   "at": "2026-12-11T19:43:32.656440+03:00",
    "error": "no Instagram account linked to the pages this token can see",
    "last_ok": "2026-12-10T11:40:51.370406+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-11T19:33:28.905001+03:00",
+   "at": "2026-12-11T19:43:32.656440+03:00",
    "posts": 5
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-11T19:33:28.905001+03:00",
+   "at": "2026-12-11T19:43:32.656440+03:00",
    "posts": 14
   }
  }
