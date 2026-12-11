@@ -430,7 +430,7 @@
    "title": "#5KChallenge ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7717176350288792850?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-09T05:45:44+00:00",
-   "views": 128
+   "views": 129
   },
   "tiktok:7717281583618657544": {
    "key": "tiktok:7717281583618657544",
@@ -473,23 +473,23 @@
   "2026-12-08": 562039,
   "2026-12-09": 572355,
   "2026-12-10": 576694,
-  "2026-12-11": 576718
+  "2026-12-11": 576719
  },
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-11T10:09:48.393076+03:00",
+   "at": "2026-12-11T10:19:51.438016+03:00",
    "error": "no Instagram account linked to the pages this token can see",
    "last_ok": "2026-12-10T11:40:51.370406+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-11T10:09:48.393076+03:00",
+   "at": "2026-12-11T10:19:51.438016+03:00",
    "posts": 5
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-11T10:09:48.393076+03:00",
+   "at": "2026-12-11T10:19:51.438016+03:00",
    "posts": 13
   }
  }
