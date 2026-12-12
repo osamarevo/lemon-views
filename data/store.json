@@ -475,7 +475,7 @@
    "title": "عادي تبقى في عالم الاحلام وتترك الوصول للنتايج علينا ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7718437660620049672?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-12T15:20:15+00:00",
-   "views": 25
+   "views": 29
   }
  },
  "history": {
@@ -492,23 +492,23 @@
   "2026-12-09": 572355,
   "2026-12-10": 576694,
   "2026-12-11": 576838,
-  "2026-12-12": 576950
+  "2026-12-12": 576954
  },
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-12T20:23:08.899296+03:00",
+   "at": "2026-12-12T20:33:11.965230+03:00",
    "error": "no Instagram account linked to the pages this token can see",
    "last_ok": "2026-12-10T11:40:51.370406+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-12T20:23:08.899296+03:00",
+   "at": "2026-12-12T20:33:11.965230+03:00",
    "posts": 5
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-12T20:23:08.899296+03:00",
+   "at": "2026-12-12T20:33:11.965230+03:00",
    "posts": 15
   }
  }
