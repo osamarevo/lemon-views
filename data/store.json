@@ -497,19 +497,20 @@
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-12T21:13:24.059532+03:00",
+   "at": "2026-12-12T21:23:27.121457+03:00",
    "error": "no Instagram account linked to the pages this token can see",
    "last_ok": "2026-12-10T11:40:51.370406+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-12T21:13:24.059532+03:00",
+   "at": "2026-12-12T21:23:27.121457+03:00",
    "posts": 5
   },
   "tiktok": {
-   "ok": true,
-   "at": "2026-12-12T21:13:24.059532+03:00",
-   "posts": 15
+   "ok": false,
+   "at": "2026-12-12T21:23:27.121457+03:00",
+   "error": "HTTP 500 from https://open.tiktokapis.com/v2/video/list/: {\"error\":{\"code\":\"internal_error\",\"message\":\"Something went wrong. Please try again later.\",\"log_id\":\"202612130223291FF12686EF0A0882DE49\"}}",
+   "last_ok": "2026-12-12T21:13:24.059532+03:00"
   }
  }
 }
