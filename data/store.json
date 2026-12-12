@@ -475,7 +475,7 @@
    "title": "عادي تبقى في عالم الاحلام وتترك الوصول للنتايج علينا ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7718437660620049672?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-12T15:20:15+00:00",
-   "views": 36
+   "views": 37
   }
  },
  "history": {
@@ -492,25 +492,24 @@
   "2026-12-09": 572355,
   "2026-12-10": 576694,
   "2026-12-11": 576838,
-  "2026-12-12": 576963
+  "2026-12-12": 576964
  },
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-12T21:23:27.121457+03:00",
+   "at": "2026-12-12T21:33:32.136199+03:00",
    "error": "no Instagram account linked to the pages this token can see",
    "last_ok": "2026-12-10T11:40:51.370406+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-12T21:23:27.121457+03:00",
+   "at": "2026-12-12T21:33:32.136199+03:00",
    "posts": 5
   },
   "tiktok": {
-   "ok": false,
-   "at": "2026-12-12T21:23:27.121457+03:00",
-   "error": "HTTP 500 from https://open.tiktokapis.com/v2/video/list/: {\"error\":{\"code\":\"internal_error\",\"message\":\"Something went wrong. Please try again later.\",\"log_id\":\"202612130223291FF12686EF0A0882DE49\"}}",
-   "last_ok": "2026-12-12T21:13:24.059532+03:00"
+   "ok": true,
+   "at": "2026-12-12T21:33:32.136199+03:00",
+   "posts": 15
   }
  }
 }
