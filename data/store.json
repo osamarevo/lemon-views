@@ -106,7 +106,7 @@
    "title": "بدك مليون مشاهدة شوف الفيديو #مليون#فيو#لايك#كومنت",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7712842833593470260?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-11-27T13:29:32+00:00",
-   "views": 91653
+   "views": 91654
   },
   "instagram:18365794597220940": {
    "key": "instagram:18365794597220940",
@@ -466,7 +466,7 @@
    "title": "منو مايبي نتايج مضمونة ؟ مع ليمون توقيع العقد والوصول للنتايج اسرع حتى من طلب استكانة شاي ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7718023731200740616?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-11T12:34:04+00:00",
-   "views": 143
+   "views": 144
   }
  },
  "history": {
@@ -483,23 +483,23 @@
   "2026-12-09": 572355,
   "2026-12-10": 576694,
   "2026-12-11": 576838,
-  "2026-12-12": 576904
+  "2026-12-12": 576906
  },
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-12T12:59:59.116372+03:00",
+   "at": "2026-12-12T13:10:02.235652+03:00",
    "error": "no Instagram account linked to the pages this token can see",
    "last_ok": "2026-12-10T11:40:51.370406+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-12T12:59:59.116372+03:00",
+   "at": "2026-12-12T13:10:02.235652+03:00",
    "posts": 5
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-12T12:59:59.116372+03:00",
+   "at": "2026-12-12T13:10:02.235652+03:00",
    "posts": 14
   }
  }
