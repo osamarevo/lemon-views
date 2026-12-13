@@ -511,7 +511,7 @@
    "title": "",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7718832377874615570?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-13T16:51:59+00:00",
-   "views": 25
+   "views": 27
   }
  },
  "history": {
@@ -529,23 +529,23 @@
   "2026-12-10": 576694,
   "2026-12-11": 576838,
   "2026-12-12": 576999,
-  "2026-12-13": 611063
+  "2026-12-13": 611065
  },
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-13T21:35:13.429444+03:00",
+   "at": "2026-12-13T21:45:16.431227+03:00",
    "error": "no Instagram account linked to the pages this token can see",
    "last_ok": "2026-12-13T17:53:41.617453+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-13T21:35:13.429444+03:00",
+   "at": "2026-12-13T21:45:16.431227+03:00",
    "posts": 5
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-13T21:35:13.429444+03:00",
+   "at": "2026-12-13T21:45:16.431227+03:00",
    "posts": 17
   }
  }
