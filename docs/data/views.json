@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-14T01:49:06.793988+03:00",
+ "updated": "2026-12-14T01:59:18.654899+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 639764,
+ "total": 640241,
  "platforms": {
-  "instagram": 249156,
-  "tiktok": 386589,
+  "instagram": 249627,
+  "tiktok": 386595,
   "youtube": 4019
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-14T01:49:06.793988+03:00"
+   "at": "2026-12-14T01:59:18.654899+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-14T01:49:06.793988+03:00"
+   "at": "2026-12-14T01:59:18.654899+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-14T01:49:06.793988+03:00"
+   "at": "2026-12-14T01:59:18.654899+03:00"
   }
  },
  "history": [
@@ -90,7 +90,7 @@
   },
   {
    "date": "2026-12-14",
-   "total": 639764
+   "total": 640241
   }
  ],
  "top": [
@@ -127,7 +127,7 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 58542
+   "views": 58557
   },
   {
    "platform": "tiktok",
@@ -137,18 +137,18 @@
    "views": 43032
   },
   {
+   "platform": "instagram",
+   "type": "reel",
+   "title": "منو ما يبي نتايج مضمونة؟",
+   "url": "https://www.instagram.com/reel/Dgx0ytcizgY/",
+   "views": 22114
+  },
+  {
    "platform": "tiktok",
    "type": "video",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة المحتوى واستقطاب جمهور وسبونسر وم",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7715016741964827922?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "views": 21946
-  },
-  {
-   "platform": "instagram",
-   "type": "reel",
-   "title": "منو ما يبي نتايج مضمونة؟",
-   "url": "https://www.instagram.com/reel/Dgx0ytcizgY/",
-   "views": 21693
   }
  ]
 }
