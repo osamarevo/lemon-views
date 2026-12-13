@@ -319,7 +319,10 @@ def main():
         "total": total,
         "platforms": by_platform,
         "status": {k: {"ok": v["ok"], "at": v["at"]} for k, v in store["status"].items()},
-        "history": [{"date": d, "total": t} for d, t in sorted(store["history"].items())],
+        # history_adjust in config.json spreads views that landed late (a platform was
+        # down and caught up in one run) back over the days they really came in.
+        "history": [{"date": d, "total": t + cfg.get("history_adjust", {}).get(d, 0)}
+                    for d, t in sorted(store["history"].items())],
         "top": [{k: p[k] for k in ("platform", "type", "title", "url", "views")} for p in top],
     })
     print("total views: %d" % total)
