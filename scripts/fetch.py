@@ -72,7 +72,10 @@ def warn(msg):
 
 # ---------------------------------------------------------------- Instagram
 def fetch_instagram(cfg, start):
-    uid, token = os.environ.get("IG_USER_ID"), os.environ.get("IG_ACCESS_TOKEN")
+    # The account id is stored in config.json: Facebook's page lookup below
+    # sometimes comes back empty, which used to stop Instagram counting for hours.
+    uid = os.environ.get("IG_USER_ID") or cfg.get("user_id")
+    token = os.environ.get("IG_ACCESS_TOKEN")
     if not token:
         raise RuntimeError("IG_ACCESS_TOKEN not set")
     base = "https://%s/%s" % (cfg.get("host", "graph.facebook.com"), cfg.get("api_version", "v23.0"))
