@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-14T09:12:01.887521+03:00",
+ "updated": "2026-12-14T09:22:28.980051+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 481438,
+ "total": 632501,
  "platforms": {
-  "instagram": 90694,
-  "tiktok": 386725,
+  "instagram": 241750,
+  "tiktok": 386732,
   "youtube": 4019
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-14T09:12:01.887521+03:00"
+   "at": "2026-12-14T09:22:28.980051+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-14T09:12:01.887521+03:00"
+   "at": "2026-12-14T09:22:28.980051+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-14T09:12:01.887521+03:00"
+   "at": "2026-12-14T09:22:28.980051+03:00"
   }
  },
  "history": [
@@ -90,7 +90,7 @@
   },
   {
    "date": "2026-12-14",
-   "total": 481438
+   "total": 632501
   }
  ],
  "top": [
@@ -100,6 +100,13 @@
    "title": "نزلنا معرض Nexus وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أحد يضمن ال",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714694558071786760?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "views": 143048
+  },
+  {
+   "platform": "instagram",
+   "type": "reel",
+   "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
+   "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
+   "views": 126494
   },
   {
    "platform": "tiktok",
@@ -134,7 +141,7 @@
    "type": "reel",
    "title": "منو ما يبي نتايج مضمونة؟",
    "url": "https://www.instagram.com/reel/Dgx0ytcizgY/",
-   "views": 27456
+   "views": 29187
   },
   {
    "platform": "tiktok",
@@ -142,13 +149,6 @@
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة المحتوى واستقطاب جمهور وسبونسر وم",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7715016741964827922?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "views": 21946
-  },
-  {
-   "platform": "instagram",
-   "type": "reel",
-   "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
-   "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
-   "views": 12687
   }
  ]
 }
