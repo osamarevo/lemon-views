@@ -493,7 +493,7 @@
    "title": "منو ما يبي نتايج مضمونة؟",
    "url": "https://www.instagram.com/reel/Dgx0ytcizgY/",
    "published": "2026-12-10T18:45:16+0000",
-   "views": 29230
+   "views": 29232
   },
   "tiktok:7718832427048684818": {
    "key": "tiktok:7718832427048684818",
@@ -502,7 +502,7 @@
    "title": "",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7718832427048684818?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-13T16:52:10+00:00",
-   "views": 147
+   "views": 149
   },
   "tiktok:7718832377874615570": {
    "key": "tiktok:7718832377874615570",
@@ -511,7 +511,7 @@
    "title": "",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7718832377874615570?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-13T16:51:59+00:00",
-   "views": 170
+   "views": 171
   },
   "instagram:18133969712483600": {
    "key": "instagram:18133969712483600",
@@ -539,22 +539,22 @@
   "2026-12-11": 576838,
   "2026-12-12": 576999,
   "2026-12-13": 631994,
-  "2026-12-14": 648556
+  "2026-12-14": 648561
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-14T10:34:25.161843+03:00",
+   "at": "2026-12-14T10:44:37.269533+03:00",
    "posts": 15
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-14T10:34:25.161843+03:00",
+   "at": "2026-12-14T10:44:37.269533+03:00",
    "posts": 5
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-14T10:34:25.161843+03:00",
+   "at": "2026-12-14T10:44:37.269533+03:00",
    "posts": 17
   }
  }
