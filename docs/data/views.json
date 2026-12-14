@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-14T23:54:55.073339+03:00",
+ "updated": "2026-12-15T00:05:07.073831+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 678670,
+ "total": 679085,
  "platforms": {
-  "instagram": 287397,
-  "tiktok": 387254,
+  "instagram": 287811,
+  "tiktok": 387255,
   "youtube": 4019
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-14T23:54:55.073339+03:00"
+   "at": "2026-12-15T00:05:07.073831+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-14T23:54:55.073339+03:00"
+   "at": "2026-12-15T00:05:07.073831+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-14T23:54:55.073339+03:00"
+   "at": "2026-12-15T00:05:07.073831+03:00"
   }
  },
  "history": [
@@ -91,6 +91,10 @@
   {
    "date": "2026-12-14",
    "total": 678670
+  },
+  {
+   "date": "2026-12-15",
+   "total": 679085
   }
  ],
  "top": [
@@ -127,14 +131,14 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 61328
+   "views": 61350
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "منو ما يبي نتايج مضمونة؟",
    "url": "https://www.instagram.com/reel/Dgx0ytcizgY/",
-   "views": 49851
+   "views": 50213
   },
   {
    "platform": "tiktok",
