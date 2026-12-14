@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-14T21:42:23.951913+03:00",
+ "updated": "2026-12-14T21:52:27.056699+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 661673,
+ "total": 673725,
  "platforms": {
-  "instagram": 270430,
-  "tiktok": 387224,
+  "instagram": 282479,
+  "tiktok": 387227,
   "youtube": 4019
  },
  "status": {
   "instagram": {
-   "ok": false,
-   "at": "2026-12-14T21:42:23.951913+03:00"
+   "ok": true,
+   "at": "2026-12-14T21:52:27.056699+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-14T21:42:23.951913+03:00"
+   "at": "2026-12-14T21:52:27.056699+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-14T21:42:23.951913+03:00"
+   "at": "2026-12-14T21:52:27.056699+03:00"
   }
  },
  "history": [
@@ -90,7 +90,7 @@
   },
   {
    "date": "2026-12-14",
-   "total": 661673
+   "total": 673725
   }
  ],
  "top": [
@@ -106,7 +106,7 @@
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 126515
+   "views": 126534
   },
   {
    "platform": "tiktok",
@@ -127,7 +127,14 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 59859
+   "views": 60833
+  },
+  {
+   "platform": "instagram",
+   "type": "reel",
+   "title": "منو ما يبي نتايج مضمونة؟",
+   "url": "https://www.instagram.com/reel/Dgx0ytcizgY/",
+   "views": 46203
   },
   {
    "platform": "tiktok",
@@ -135,13 +142,6 @@
    "title": "تخيل انك تدفع فلوس وتعمل فيديوهات وما تجيب اي نتيجة، احنا في ليمون غيرنا المعادلة وبنعطيك ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714353038445563143?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "views": 43032
-  },
-  {
-   "platform": "instagram",
-   "type": "reel",
-   "title": "منو ما يبي نتايج مضمونة؟",
-   "url": "https://www.instagram.com/reel/Dgx0ytcizgY/",
-   "views": 38290
   },
   {
    "platform": "tiktok",
