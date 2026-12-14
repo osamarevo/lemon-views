@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-14T06:55:39.276490+03:00",
+ "updated": "2026-12-14T07:05:57.707611+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 648084,
+ "total": 626052,
  "platforms": {
-  "instagram": 257391,
-  "tiktok": 386674,
+  "instagram": 235355,
+  "tiktok": 386678,
   "youtube": 4019
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-14T06:55:39.276490+03:00"
+   "at": "2026-12-14T07:05:57.707611+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-14T06:55:39.276490+03:00"
+   "at": "2026-12-14T07:05:57.707611+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-14T06:55:39.276490+03:00"
+   "at": "2026-12-14T07:05:57.707611+03:00"
   }
  },
  "history": [
@@ -90,7 +90,7 @@
   },
   {
    "date": "2026-12-14",
-   "total": 648084
+   "total": 626052
   }
  ],
  "top": [
@@ -123,13 +123,6 @@
    "views": 85165
   },
   {
-   "platform": "instagram",
-   "type": "reel",
-   "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
-   "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 58669
-  },
-  {
    "platform": "tiktok",
    "type": "video",
    "title": "تخيل انك تدفع فلوس وتعمل فيديوهات وما تجيب اي نتيجة، احنا في ليمون غيرنا المعادلة وبنعطيك ",
@@ -139,9 +132,16 @@
   {
    "platform": "instagram",
    "type": "reel",
+   "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
+   "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
+   "views": 42714
+  },
+  {
+   "platform": "instagram",
+   "type": "reel",
    "title": "منو ما يبي نتايج مضمونة؟",
    "url": "https://www.instagram.com/reel/Dgx0ytcizgY/",
-   "views": 28923
+   "views": 29127
   },
   {
    "platform": "tiktok",
