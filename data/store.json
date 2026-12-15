@@ -502,7 +502,7 @@
    "title": "",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7718832427048684818?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-13T16:52:10+00:00",
-   "views": 330
+   "views": 331
   },
   "tiktok:7718832377874615570": {
    "key": "tiktok:7718832377874615570",
@@ -529,7 +529,7 @@
    "title": "التصوير فن ....  وليمون اهله ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7719101700534963463?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-14T10:17:07+00:00",
-   "views": 178
+   "views": 179
   },
   "instagram:18636444358071091": {
    "key": "instagram:18636444358071091",
@@ -558,23 +558,23 @@
   "2026-12-12": 576999,
   "2026-12-13": 631994,
   "2026-12-14": 678670,
-  "2026-12-15": 698551
+  "2026-12-15": 698553
  },
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-15T13:13:26.812638+03:00",
+   "at": "2026-12-15T13:23:29.980207+03:00",
    "error": "HTTP 400 from https://graph.facebook.com/v27.0/17841480235038288/media: {\"error\":{\"message\":\"Unsupported get request. Object with ID '17841480235038288' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:/",
    "last_ok": "2026-12-15T11:52:49.717366+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-15T13:13:26.812638+03:00",
+   "at": "2026-12-15T13:23:29.980207+03:00",
    "posts": 5
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-15T13:13:26.812638+03:00",
+   "at": "2026-12-15T13:23:29.980207+03:00",
    "posts": 18
   }
  }
