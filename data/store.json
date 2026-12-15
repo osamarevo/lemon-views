@@ -124,7 +124,7 @@
    "title": "تخيل انك تدفع فلوس وتعمل فيديوهات وما تجيب اي نتيجة، احنا في ليمون غيرنا المعادلة وبنعطيك ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714353038445563143?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-01T15:09:50+00:00",
-   "views": 43032
+   "views": 43033
   },
   "instagram:17915826264484685": {
    "key": "instagram:17915826264484685",
@@ -529,7 +529,7 @@
    "title": "التصوير فن ....  وليمون اهله ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7719101700534963463?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-14T10:17:07+00:00",
-   "views": 219
+   "views": 220
   },
   "instagram:18636444358071091": {
    "key": "instagram:18636444358071091",
@@ -547,7 +547,7 @@
    "title": "#تصوير#مطاعم_الكويت🔥 #احترافي ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7719494926106397959?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-15T11:43:02+00:00",
-   "views": 39
+   "views": 42
   }
  },
  "history": {
@@ -567,23 +567,23 @@
   "2026-12-12": 576999,
   "2026-12-13": 631994,
   "2026-12-14": 678670,
-  "2026-12-15": 698644
+  "2026-12-15": 698649
  },
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-15T18:35:35.131803+03:00",
+   "at": "2026-12-15T18:45:39.503995+03:00",
    "error": "HTTP 400 from https://graph.facebook.com/v27.0/17841480235038288/media: {\"error\":{\"message\":\"Unsupported get request. Object with ID '17841480235038288' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:/",
    "last_ok": "2026-12-15T11:52:49.717366+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-15T18:35:35.131803+03:00",
+   "at": "2026-12-15T18:45:39.503995+03:00",
    "posts": 5
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-15T18:35:35.131803+03:00",
+   "at": "2026-12-15T18:45:39.503995+03:00",
    "posts": 19
   }
  }

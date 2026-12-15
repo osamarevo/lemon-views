@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-15T18:35:35.131803+03:00",
+ "updated": "2026-12-15T18:45:39.503995+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 698644,
+ "total": 698649,
  "platforms": {
   "instagram": 307218,
-  "tiktok": 387407,
+  "tiktok": 387412,
   "youtube": 4019
  },
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-15T18:35:35.131803+03:00"
+   "at": "2026-12-15T18:45:39.503995+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-15T18:35:35.131803+03:00"
+   "at": "2026-12-15T18:45:39.503995+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-15T18:35:35.131803+03:00"
+   "at": "2026-12-15T18:45:39.503995+03:00"
   }
  },
  "history": [
@@ -94,7 +94,7 @@
   },
   {
    "date": "2026-12-15",
-   "total": 698644
+   "total": 698649
   }
  ],
  "top": [
@@ -145,7 +145,7 @@
    "type": "video",
    "title": "تخيل انك تدفع فلوس وتعمل فيديوهات وما تجيب اي نتيجة، احنا في ليمون غيرنا المعادلة وبنعطيك ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714353038445563143?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 43032
+   "views": 43033
   },
   {
    "platform": "tiktok",
