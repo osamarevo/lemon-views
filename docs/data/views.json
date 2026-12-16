@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-16T18:56:33.557175+03:00",
+ "updated": "2026-12-16T19:06:57.672455+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 728959,
+ "total": 729617,
  "platforms": {
-  "instagram": 336983,
-  "tiktok": 387957,
+  "instagram": 337633,
+  "tiktok": 387965,
   "youtube": 4019
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-16T18:56:33.557175+03:00"
+   "at": "2026-12-16T19:06:57.672455+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-16T18:56:33.557175+03:00"
+   "at": "2026-12-16T19:06:57.672455+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-16T18:56:33.557175+03:00"
+   "at": "2026-12-16T19:06:57.672455+03:00"
   }
  },
  "history": [
@@ -98,7 +98,7 @@
   },
   {
    "date": "2026-12-16",
-   "total": 728959
+   "total": 729617
   }
  ],
  "top": [
@@ -117,18 +117,18 @@
    "views": 126615
   },
   {
+   "platform": "instagram",
+   "type": "reel",
+   "title": "منو ما يبي نتايج مضمونة؟",
+   "url": "https://www.instagram.com/reel/Dgx0ytcizgY/",
+   "views": 91673
+  },
+  {
    "platform": "tiktok",
    "type": "video",
    "title": "بدك مليون مشاهدة شوف الفيديو #مليون#فيو#لايك#كومنت",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7712842833593470260?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "views": 91660
-  },
-  {
-   "platform": "instagram",
-   "type": "reel",
-   "title": "منو ما يبي نتايج مضمونة؟",
-   "url": "https://www.instagram.com/reel/Dgx0ytcizgY/",
-   "views": 91115
   },
   {
    "platform": "tiktok",
@@ -142,7 +142,7 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 64440
+   "views": 64481
   },
   {
    "platform": "tiktok",
@@ -156,7 +156,7 @@
    "type": "reel",
    "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
    "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
-   "views": 24257
+   "views": 24299
   }
  ]
 }
