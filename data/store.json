@@ -547,7 +547,7 @@
    "title": "#تصوير#مطاعم_الكويت🔥 #احترافي ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7719494926106397959?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-15T11:43:02+00:00",
-   "views": 242
+   "views": 243
   },
   "tiktok:7719860228950478087": {
    "key": "tiktok:7719860228950478087",
@@ -565,7 +565,16 @@
    "title": "من الفكرة إلى اللقطة الأخيرة.. نحول منتجك إلى تجربة بصرية تفتح الشهية! 🎥✨ في هذا العمل لـ ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7719870151574703378?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-16T11:59:07+00:00",
-   "views": 7
+   "views": 10
+  },
+  "tiktok:7719877269975764232": {
+   "key": "tiktok:7719877269975764232",
+   "platform": "tiktok",
+   "type": "video",
+   "title": "في تصوير الحلويات، التفاصيل السريعة هي اللي تصنع اللقطة! 🎥✨ في هذا العمل للبقلاوة الباردة،",
+   "url": "https://www.tiktok.com/@lemonproductuionss/video/7719877269975764232?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
+   "published": "2026-12-16T12:26:43+00:00",
+   "views": 2
   }
  },
  "history": {
@@ -586,24 +595,24 @@
   "2026-12-13": 631994,
   "2026-12-14": 678670,
   "2026-12-15": 698932,
-  "2026-12-16": 699065
+  "2026-12-16": 699071
  },
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-16T15:24:14.158820+03:00",
+   "at": "2026-12-16T15:34:17.881436+03:00",
    "error": "HTTP 400 from https://graph.facebook.com/v27.0/17841480235038288/media: {\"error\":{\"message\":\"Unsupported get request. Object with ID '17841480235038288' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:/",
    "last_ok": "2026-12-15T11:52:49.717366+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-16T15:24:14.158820+03:00",
+   "at": "2026-12-16T15:34:17.881436+03:00",
    "posts": 5
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-16T15:24:14.158820+03:00",
-   "posts": 20
+   "at": "2026-12-16T15:34:17.881436+03:00",
+   "posts": 21
   }
  }
 }
