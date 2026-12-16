@@ -573,18 +573,18 @@
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-16T13:53:38.217927+03:00",
+   "at": "2026-12-16T14:03:41.538705+03:00",
    "error": "HTTP 400 from https://graph.facebook.com/v27.0/17841480235038288/media: {\"error\":{\"message\":\"Unsupported get request. Object with ID '17841480235038288' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:/",
    "last_ok": "2026-12-15T11:52:49.717366+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-16T13:53:38.217927+03:00",
+   "at": "2026-12-16T14:03:41.538705+03:00",
    "posts": 5
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-16T13:53:38.217927+03:00",
+   "at": "2026-12-16T14:03:41.538705+03:00",
    "posts": 19
   }
  }
