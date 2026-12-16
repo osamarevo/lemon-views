@@ -502,7 +502,7 @@
    "title": "",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7718832427048684818?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-13T16:52:10+00:00",
-   "views": 338
+   "views": 339
   },
   "tiktok:7718832377874615570": {
    "key": "tiktok:7718832377874615570",
@@ -547,7 +547,7 @@
    "title": "#تصوير#مطاعم_الكويت🔥 #احترافي ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7719494926106397959?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "published": "2026-12-15T11:43:02+00:00",
-   "views": 185
+   "views": 186
   }
  },
  "history": {
@@ -568,23 +568,23 @@
   "2026-12-13": 631994,
   "2026-12-14": 678670,
   "2026-12-15": 698932,
-  "2026-12-16": 698979
+  "2026-12-16": 698981
  },
  "status": {
   "instagram": {
    "ok": false,
-   "at": "2026-12-16T06:40:55.174088+03:00",
+   "at": "2026-12-16T06:50:58.577053+03:00",
    "error": "HTTP 400 from https://graph.facebook.com/v27.0/17841480235038288/media: {\"error\":{\"message\":\"Unsupported get request. Object with ID '17841480235038288' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:/",
    "last_ok": "2026-12-15T11:52:49.717366+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-16T06:40:55.174088+03:00",
+   "at": "2026-12-16T06:50:58.577053+03:00",
    "posts": 5
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-16T06:40:55.174088+03:00",
+   "at": "2026-12-16T06:50:58.577053+03:00",
    "posts": 19
   }
  }
