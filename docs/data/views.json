@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-17T10:05:25.659622+03:00",
+ "updated": "2026-12-17T10:15:39.247424+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 769741,
+ "total": 770100,
  "platforms": {
-  "instagram": 377538,
+  "instagram": 377897,
   "tiktok": 388184,
   "youtube": 4019
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-17T10:05:25.659622+03:00"
+   "at": "2026-12-17T10:15:39.247424+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-17T10:05:25.659622+03:00"
+   "at": "2026-12-17T10:15:39.247424+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-17T10:05:25.659622+03:00"
+   "at": "2026-12-17T10:15:39.247424+03:00"
   }
  },
  "history": [
@@ -102,7 +102,7 @@
   },
   {
    "date": "2026-12-17",
-   "total": 769741
+   "total": 770100
   }
  ],
  "top": [
@@ -116,16 +116,16 @@
   {
    "platform": "instagram",
    "type": "reel",
-   "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
-   "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 126657
+   "title": "منو ما يبي نتايج مضمونة؟",
+   "url": "https://www.instagram.com/reel/Dgx0ytcizgY/",
+   "views": 126864
   },
   {
    "platform": "instagram",
    "type": "reel",
-   "title": "منو ما يبي نتايج مضمونة؟",
-   "url": "https://www.instagram.com/reel/Dgx0ytcizgY/",
-   "views": 126558
+   "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
+   "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
+   "views": 126657
   },
   {
    "platform": "tiktok",
@@ -146,7 +146,7 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 66143
+   "views": 66159
   },
   {
    "platform": "tiktok",
@@ -160,7 +160,7 @@
    "type": "reel",
    "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
    "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
-   "views": 27000
+   "views": 27032
   }
  ]
 }
