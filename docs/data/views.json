@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-18T01:36:20.686807+03:00",
+ "updated": "2026-12-18T01:46:32.508872+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 808407,
+ "total": 808965,
  "platforms": {
-  "instagram": 415718,
-  "tiktok": 388670,
+  "instagram": 416254,
+  "tiktok": 388692,
   "youtube": 4019
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-18T01:36:20.686807+03:00"
+   "at": "2026-12-18T01:46:32.508872+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-18T01:36:20.686807+03:00"
+   "at": "2026-12-18T01:46:32.508872+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-18T01:36:20.686807+03:00"
+   "at": "2026-12-18T01:46:32.508872+03:00"
   }
  },
  "history": [
@@ -106,7 +106,7 @@
   },
   {
    "date": "2026-12-18",
-   "total": 808407
+   "total": 808965
   }
  ],
  "top": [
@@ -115,7 +115,7 @@
    "type": "video",
    "title": "نزلنا معرض Nexus وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أحد يضمن ال",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714694558071786760?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 143060
+   "views": 143061
   },
   {
    "platform": "instagram",
@@ -129,35 +129,35 @@
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 126689
+   "views": 126690
   },
   {
    "platform": "tiktok",
    "type": "video",
    "title": "بدك مليون مشاهدة شوف الفيديو #مليون#فيو#لايك#كومنت",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7712842833593470260?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 91662
+   "views": 91663
   },
   {
    "platform": "tiktok",
    "type": "video",
    "title": "خبر عاجل: فريق ليمون استديو قرر يغير المعادلة ",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7713299797184400658?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 85166
+   "views": 85167
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 68431
+   "views": 68451
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
    "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
-   "views": 54496
+   "views": 54970
   },
   {
    "platform": "tiktok",
