@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-18T03:18:52.488468+03:00",
+ "updated": "2026-12-18T03:29:05.026276+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 811831,
+ "total": 812028,
  "platforms": {
-  "instagram": 419108,
-  "tiktok": 388704,
+  "instagram": 419304,
+  "tiktok": 388705,
   "youtube": 4019
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-18T03:18:52.488468+03:00"
+   "at": "2026-12-18T03:29:05.026276+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-18T03:18:52.488468+03:00"
+   "at": "2026-12-18T03:29:05.026276+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-18T03:18:52.488468+03:00"
+   "at": "2026-12-18T03:29:05.026276+03:00"
   }
  },
  "history": [
@@ -106,7 +106,7 @@
   },
   {
    "date": "2026-12-18",
-   "total": 811831
+   "total": 812028
   }
  ],
  "top": [
@@ -150,14 +150,14 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 68599
+   "views": 68609
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
    "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
-   "views": 57379
+   "views": 57549
   },
   {
    "platform": "tiktok",
