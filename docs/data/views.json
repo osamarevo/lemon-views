@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-18T17:07:54.080093+03:00",
+ "updated": "2026-12-18T17:18:07.794198+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 845899,
+ "total": 846594,
  "platforms": {
-  "instagram": 453108,
+  "instagram": 453803,
   "tiktok": 388772,
   "youtube": 4019
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-18T17:07:54.080093+03:00"
+   "at": "2026-12-18T17:18:07.794198+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-18T17:07:54.080093+03:00"
+   "at": "2026-12-18T17:18:07.794198+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-18T17:07:54.080093+03:00"
+   "at": "2026-12-18T17:18:07.794198+03:00"
   }
  },
  "history": [
@@ -106,7 +106,7 @@
   },
   {
    "date": "2026-12-18",
-   "total": 845899
+   "total": 846594
   }
  ],
  "top": [
@@ -129,7 +129,7 @@
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 126709
+   "views": 126710
   },
   {
    "platform": "tiktok",
@@ -143,7 +143,7 @@
    "type": "reel",
    "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
    "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
-   "views": 86488
+   "views": 87113
   },
   {
    "platform": "tiktok",
@@ -157,7 +157,7 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 70047
+   "views": 70075
   },
   {
    "platform": "tiktok",
