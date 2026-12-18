@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-18T16:47:22.991497+03:00",
+ "updated": "2026-12-18T16:57:38.518937+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 844401,
+ "total": 845126,
  "platforms": {
-  "instagram": 451611,
-  "tiktok": 388771,
+  "instagram": 452335,
+  "tiktok": 388772,
   "youtube": 4019
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-18T16:47:22.991497+03:00"
+   "at": "2026-12-18T16:57:38.518937+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-18T16:47:22.991497+03:00"
+   "at": "2026-12-18T16:57:38.518937+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-18T16:47:22.991497+03:00"
+   "at": "2026-12-18T16:57:38.518937+03:00"
   }
  },
  "history": [
@@ -106,7 +106,7 @@
   },
   {
    "date": "2026-12-18",
-   "total": 844401
+   "total": 845126
   }
  ],
  "top": [
@@ -139,6 +139,13 @@
    "views": 91663
   },
   {
+   "platform": "instagram",
+   "type": "reel",
+   "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
+   "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
+   "views": 85796
+  },
+  {
    "platform": "tiktok",
    "type": "video",
    "title": "خبر عاجل: فريق ليمون استديو قرر يغير المعادلة ",
@@ -148,16 +155,9 @@
   {
    "platform": "instagram",
    "type": "reel",
-   "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
-   "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
-   "views": 85155
-  },
-  {
-   "platform": "instagram",
-   "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 69985
+   "views": 70016
   },
   {
    "platform": "tiktok",
