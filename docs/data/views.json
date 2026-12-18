@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-18T18:40:11.186560+03:00",
+ "updated": "2026-12-18T18:50:28.574529+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 851871,
+ "total": 852560,
  "platforms": {
-  "instagram": 459064,
-  "tiktok": 388788,
+  "instagram": 459745,
+  "tiktok": 388796,
   "youtube": 4019
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-18T18:40:11.186560+03:00"
+   "at": "2026-12-18T18:50:28.574529+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-18T18:40:11.186560+03:00"
+   "at": "2026-12-18T18:50:28.574529+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-18T18:40:11.186560+03:00"
+   "at": "2026-12-18T18:50:28.574529+03:00"
   }
  },
  "history": [
@@ -106,7 +106,7 @@
   },
   {
    "date": "2026-12-18",
-   "total": 851871
+   "total": 852560
   }
  ],
  "top": [
@@ -129,7 +129,14 @@
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 126711
+   "views": 126712
+  },
+  {
+   "platform": "instagram",
+   "type": "reel",
+   "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
+   "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
+   "views": 92114
   },
   {
    "platform": "tiktok",
@@ -137,13 +144,6 @@
    "title": "بدك مليون مشاهدة شوف الفيديو #مليون#فيو#لايك#كومنت",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7712842833593470260?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
    "views": 91663
-  },
-  {
-   "platform": "instagram",
-   "type": "reel",
-   "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
-   "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
-   "views": 91542
   },
   {
    "platform": "tiktok",
@@ -157,7 +157,7 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 70309
+   "views": 70336
   },
   {
    "platform": "tiktok",
