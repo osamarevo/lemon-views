@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-20T10:27:19.947543+03:00",
+ "updated": "2026-12-20T10:37:34.139013+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 920362,
+ "total": 920806,
  "platforms": {
-  "instagram": 527065,
+  "instagram": 527509,
   "tiktok": 389276,
   "youtube": 4021
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-20T10:27:19.947543+03:00"
+   "at": "2026-12-20T10:37:34.139013+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-20T10:27:19.947543+03:00"
+   "at": "2026-12-20T10:37:34.139013+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-20T10:27:19.947543+03:00"
+   "at": "2026-12-20T10:37:34.139013+03:00"
   }
  },
  "history": [
@@ -114,7 +114,7 @@
   },
   {
    "date": "2026-12-20",
-   "total": 920362
+   "total": 920806
   }
  ],
  "top": [
@@ -130,21 +130,21 @@
    "type": "reel",
    "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
    "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
-   "views": 139949
+   "views": 140273
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "منو ما يبي نتايج مضمونة؟",
    "url": "https://www.instagram.com/reel/Dgx0ytcizgY/",
-   "views": 131309
+   "views": 131310
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 126764
+   "views": 126765
   },
   {
    "platform": "tiktok",
@@ -165,7 +165,7 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 73879
+   "views": 73902
   },
   {
    "platform": "tiktok",
