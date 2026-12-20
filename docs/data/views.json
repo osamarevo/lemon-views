@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-21T00:58:22.831675+03:00",
+ "updated": "2026-12-21T01:08:38.447120+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 942688,
+ "total": 942836,
  "platforms": {
-  "instagram": 549230,
-  "tiktok": 389437,
+  "instagram": 549365,
+  "tiktok": 389450,
   "youtube": 4021
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-21T00:58:22.831675+03:00"
+   "at": "2026-12-21T01:08:38.447120+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-21T00:58:22.831675+03:00"
+   "at": "2026-12-21T01:08:38.447120+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-21T00:58:22.831675+03:00"
+   "at": "2026-12-21T01:08:38.447120+03:00"
   }
  },
  "history": [
@@ -118,7 +118,7 @@
   },
   {
    "date": "2026-12-21",
-   "total": 942688
+   "total": 942836
   }
  ],
  "top": [
@@ -127,14 +127,14 @@
    "type": "reel",
    "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
    "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
-   "views": 154900
+   "views": 154974
   },
   {
    "platform": "tiktok",
    "type": "video",
    "title": "نزلنا معرض Nexus وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أحد يضمن ال",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714694558071786760?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 143066
+   "views": 143068
   },
   {
    "platform": "instagram",
@@ -155,7 +155,7 @@
    "type": "video",
    "title": "بدك مليون مشاهدة شوف الفيديو #مليون#فيو#لايك#كومنت",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7712842833593470260?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 91664
+   "views": 91666
   },
   {
    "platform": "tiktok",
@@ -169,7 +169,7 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 76772
+   "views": 76796
   },
   {
    "platform": "tiktok",
