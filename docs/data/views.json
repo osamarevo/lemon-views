@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-21T15:28:41.604263+03:00",
+ "updated": "2026-12-21T15:38:57.691811+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 957005,
+ "total": 957230,
  "platforms": {
-  "instagram": 563432,
-  "tiktok": 389552,
+  "instagram": 563656,
+  "tiktok": 389553,
   "youtube": 4021
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-21T15:28:41.604263+03:00"
+   "at": "2026-12-21T15:38:57.691811+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-21T15:28:41.604263+03:00"
+   "at": "2026-12-21T15:38:57.691811+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-21T15:28:41.604263+03:00"
+   "at": "2026-12-21T15:38:57.691811+03:00"
   }
  },
  "history": [
@@ -118,7 +118,7 @@
   },
   {
    "date": "2026-12-21",
-   "total": 957005
+   "total": 957230
   }
  ],
  "top": [
@@ -127,14 +127,14 @@
    "type": "reel",
    "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
    "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
-   "views": 164358
+   "views": 164521
   },
   {
    "platform": "tiktok",
    "type": "video",
    "title": "نزلنا معرض Nexus وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أحد يضمن ال",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714694558071786760?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 143069
+   "views": 143070
   },
   {
    "platform": "instagram",
@@ -169,7 +169,7 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 78195
+   "views": 78219
   },
   {
    "platform": "tiktok",
