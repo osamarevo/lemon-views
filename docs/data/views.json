@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-23T16:34:48.937516+03:00",
+ "updated": "2026-12-23T16:45:02.444910+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 997409,
+ "total": 997445,
  "platforms": {
-  "instagram": 603293,
-  "tiktok": 390095,
+  "instagram": 603327,
+  "tiktok": 390097,
   "youtube": 4021
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-23T16:34:48.937516+03:00"
+   "at": "2026-12-23T16:45:02.444910+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-23T16:34:48.937516+03:00"
+   "at": "2026-12-23T16:45:02.444910+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-23T16:34:48.937516+03:00"
+   "at": "2026-12-23T16:45:02.444910+03:00"
   }
  },
  "history": [
@@ -126,7 +126,7 @@
   },
   {
    "date": "2026-12-23",
-   "total": 997409
+   "total": 997445
   }
  ],
  "top": [
@@ -135,7 +135,7 @@
    "type": "reel",
    "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
    "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
-   "views": 189920
+   "views": 189923
   },
   {
    "platform": "tiktok",
@@ -149,7 +149,7 @@
    "type": "reel",
    "title": "منو ما يبي نتايج مضمونة؟",
    "url": "https://www.instagram.com/reel/Dgx0ytcizgY/",
-   "views": 131465
+   "views": 131466
   },
   {
    "platform": "instagram",
@@ -177,7 +177,7 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 82340
+   "views": 82366
   },
   {
    "platform": "tiktok",
