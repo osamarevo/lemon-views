@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-25T07:49:38.093047+03:00",
+ "updated": "2026-12-25T07:59:49.502366+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 1029874,
+ "total": 1029919,
  "platforms": {
-  "instagram": 635693,
+  "instagram": 635738,
   "tiktok": 390158,
   "youtube": 4023
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-25T07:49:38.093047+03:00"
+   "at": "2026-12-25T07:59:49.502366+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-25T07:49:38.093047+03:00"
+   "at": "2026-12-25T07:59:49.502366+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-25T07:49:38.093047+03:00"
+   "at": "2026-12-25T07:59:49.502366+03:00"
   }
  },
  "history": [
@@ -134,7 +134,7 @@
   },
   {
    "date": "2026-12-25",
-   "total": 1029874
+   "total": 1029919
   }
  ],
  "top": [
@@ -143,7 +143,7 @@
    "type": "reel",
    "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
    "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
-   "views": 206996
+   "views": 207017
   },
   {
    "platform": "tiktok",
@@ -178,7 +178,7 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 86456
+   "views": 86464
   },
   {
    "platform": "tiktok",
@@ -192,7 +192,7 @@
    "type": "reel",
    "title": "الفريق قرر يغير المعادلة في السوق، شوفوا التفاصيل!",
    "url": "https://www.instagram.com/reel/DgQgOU-i5gU/",
-   "views": 43510
+   "views": 43520
   }
  ]
 }
