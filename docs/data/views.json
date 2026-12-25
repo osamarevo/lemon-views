@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-25T10:12:45.972754+03:00",
+ "updated": "2026-12-25T10:22:55.937528+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 1030456,
+ "total": 1030529,
  "platforms": {
-  "instagram": 636275,
-  "tiktok": 390158,
+  "instagram": 636347,
+  "tiktok": 390159,
   "youtube": 4023
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-25T10:12:45.972754+03:00"
+   "at": "2026-12-25T10:22:55.937528+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-25T10:12:45.972754+03:00"
+   "at": "2026-12-25T10:22:55.937528+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-25T10:12:45.972754+03:00"
+   "at": "2026-12-25T10:22:55.937528+03:00"
   }
  },
  "history": [
@@ -134,7 +134,7 @@
   },
   {
    "date": "2026-12-25",
-   "total": 1030456
+   "total": 1030529
   }
  ],
  "top": [
@@ -143,14 +143,14 @@
    "type": "reel",
    "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
    "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
-   "views": 207255
+   "views": 207287
   },
   {
    "platform": "tiktok",
    "type": "video",
    "title": "نزلنا معرض Nexus وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أحد يضمن ال",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7714694558071786760?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 143073
+   "views": 143074
   },
   {
    "platform": "instagram",
@@ -178,7 +178,7 @@
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 86562
+   "views": 86578
   },
   {
    "platform": "tiktok",
@@ -192,7 +192,7 @@
    "type": "reel",
    "title": "الفريق قرر يغير المعادلة في السوق، شوفوا التفاصيل!",
    "url": "https://www.instagram.com/reel/DgQgOU-i5gU/",
-   "views": 43635
+   "views": 43643
   }
  ]
 }
