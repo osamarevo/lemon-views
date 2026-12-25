@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-25T17:40:53.344336+03:00",
+ "updated": "2026-12-25T17:51:05.631681+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 1033864,
+ "total": 648913,
  "platforms": {
-  "instagram": 639678,
-  "tiktok": 390163,
+  "instagram": 639791,
+  "tiktok": 5099,
   "youtube": 4023
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-25T17:40:53.344336+03:00"
+   "at": "2026-12-25T17:51:05.631681+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-25T17:40:53.344336+03:00"
+   "at": "2026-12-25T17:51:05.631681+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-25T17:40:53.344336+03:00"
+   "at": "2026-12-25T17:51:05.631681+03:00"
   }
  },
  "history": [
@@ -134,7 +134,7 @@
   },
   {
    "date": "2026-12-25",
-   "total": 1033864
+   "total": 648913
   }
  ],
  "top": [
@@ -143,14 +143,7 @@
    "type": "reel",
    "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
    "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
-   "views": 208595
-  },
-  {
-   "platform": "tiktok",
-   "type": "video",
-   "title": "نزلنا معرض Nexus وسألنا الناس شنو يهمها في السوشال ميديا وهل ممكن يصدقوا أن في أحد يضمن ال",
-   "url": "https://www.tiktok.com/@lemonproductuionss/video/7714694558071786760?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 143074
+   "views": 208653
   },
   {
    "platform": "instagram",
@@ -167,32 +160,39 @@
    "views": 127091
   },
   {
-   "platform": "tiktok",
-   "type": "video",
-   "title": "بدك مليون مشاهدة شوف الفيديو #مليون#فيو#لايك#كومنت",
-   "url": "https://www.tiktok.com/@lemonproductuionss/video/7712842833593470260?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 91673
-  },
-  {
    "platform": "instagram",
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 87809
-  },
-  {
-   "platform": "tiktok",
-   "type": "video",
-   "title": "خبر عاجل: فريق ليمون استديو قرر يغير المعادلة ",
-   "url": "https://www.tiktok.com/@lemonproductuionss/video/7713299797184400658?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 85171
+   "views": 87842
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "الفريق قرر يغير المعادلة في السوق، شوفوا التفاصيل!",
    "url": "https://www.instagram.com/reel/DgQgOU-i5gU/",
-   "views": 43969
+   "views": 43985
+  },
+  {
+   "platform": "instagram",
+   "type": "reel",
+   "title": "تخيل أن الناس تشوف مشروعك أكثر ما تشوف #أبراج_الكويت 🥳",
+   "url": "https://www.instagram.com/reel/Dgp9yajNkFP/",
+   "views": 13683
+  },
+  {
+   "platform": "instagram",
+   "type": "reel",
+   "title": "Cinema doesn’t need much light.",
+   "url": "https://www.instagram.com/reel/DgkyPOytSkB/",
+   "views": 6965
+  },
+  {
+   "platform": "instagram",
+   "type": "reel",
+   "title": "lemonproductionss",
+   "url": "https://www.instagram.com/reel/DgVY_z4t03Y/",
+   "views": 5967
   }
  ]
 }
