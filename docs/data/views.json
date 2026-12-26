@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-26T09:23:15.986906+03:00",
+ "updated": "2026-12-26T09:33:26.378565+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 1042530,
+ "total": 1042634,
  "platforms": {
-  "instagram": 648330,
-  "tiktok": 390177,
+  "instagram": 648433,
+  "tiktok": 390178,
   "youtube": 4023
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-26T09:23:15.986906+03:00"
+   "at": "2026-12-26T09:33:26.378565+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-26T09:23:15.986906+03:00"
+   "at": "2026-12-26T09:33:26.378565+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-26T09:23:15.986906+03:00"
+   "at": "2026-12-26T09:33:26.378565+03:00"
   }
  },
  "history": [
@@ -138,7 +138,7 @@
   },
   {
    "date": "2026-12-26",
-   "total": 1042530
+   "total": 1042634
   }
  ],
  "top": [
@@ -147,7 +147,7 @@
    "type": "reel",
    "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
    "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
-   "views": 212619
+   "views": 212649
   },
   {
    "platform": "tiktok",
@@ -161,7 +161,7 @@
    "type": "reel",
    "title": "منو ما يبي نتايج مضمونة؟",
    "url": "https://www.instagram.com/reel/Dgx0ytcizgY/",
-   "views": 131557
+   "views": 131558
   },
   {
    "platform": "instagram",
@@ -175,14 +175,14 @@
    "type": "video",
    "title": "بدك مليون مشاهدة شوف الفيديو #مليون#فيو#لايك#كومنت",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7712842833593470260?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 91674
+   "views": 91675
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 89729
+   "views": 89774
   },
   {
    "platform": "tiktok",
@@ -196,7 +196,7 @@
    "type": "reel",
    "title": "الفريق قرر يغير المعادلة في السوق، شوفوا التفاصيل!",
    "url": "https://www.instagram.com/reel/DgQgOU-i5gU/",
-   "views": 45542
+   "views": 45562
   }
  ]
 }
