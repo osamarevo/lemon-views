@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-27T23:45:11.789267+03:00",
+ "updated": "2026-12-27T23:55:23.561009+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 1063424,
+ "total": 1063545,
  "platforms": {
-  "instagram": 669151,
-  "tiktok": 390249,
+  "instagram": 669270,
+  "tiktok": 390251,
   "youtube": 4024
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-27T23:45:11.789267+03:00"
+   "at": "2026-12-27T23:55:23.561009+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-27T23:45:11.789267+03:00"
+   "at": "2026-12-27T23:55:23.561009+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-27T23:45:11.789267+03:00"
+   "at": "2026-12-27T23:55:23.561009+03:00"
   }
  },
  "history": [
@@ -142,7 +142,7 @@
   },
   {
    "date": "2026-12-27",
-   "total": 1063424
+   "total": 1063545
   }
  ],
  "top": [
@@ -151,7 +151,7 @@
    "type": "reel",
    "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
    "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
-   "views": 221605
+   "views": 221640
   },
   {
    "platform": "tiktok",
@@ -165,21 +165,21 @@
    "type": "reel",
    "title": "منو ما يبي نتايج مضمونة؟",
    "url": "https://www.instagram.com/reel/Dgx0ytcizgY/",
-   "views": 131606
+   "views": 131607
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 127239
+   "views": 127242
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "والله خوش تحدي يوصلونك مليون مشاهدة بعمل حملات بين صناعة محتوى واستقطاب جمهور وسبونسر ومشا",
    "url": "https://www.instagram.com/reel/DgUspU9NrCZ/",
-   "views": 95970
+   "views": 96002
   },
   {
    "platform": "tiktok",
@@ -200,7 +200,7 @@
    "type": "reel",
    "title": "الفريق قرر يغير المعادلة في السوق، شوفوا التفاصيل!",
    "url": "https://www.instagram.com/reel/DgQgOU-i5gU/",
-   "views": 48658
+   "views": 48684
   }
  ]
 }
