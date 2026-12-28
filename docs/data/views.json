@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-28T21:15:52.988824+03:00",
+ "updated": "2026-12-28T21:26:09.592249+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 1066293,
+ "total": 1066303,
  "platforms": {
-  "instagram": 671868,
-  "tiktok": 390401,
+  "instagram": 671877,
+  "tiktok": 390402,
   "youtube": 4024
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-28T21:15:52.988824+03:00"
+   "at": "2026-12-28T21:26:09.592249+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-28T21:15:52.988824+03:00"
+   "at": "2026-12-28T21:26:09.592249+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-28T21:15:52.988824+03:00"
+   "at": "2026-12-28T21:26:09.592249+03:00"
   }
  },
  "history": [
@@ -146,7 +146,7 @@
   },
   {
    "date": "2026-12-28",
-   "total": 1066293
+   "total": 1066303
   }
  ],
  "top": [
@@ -155,7 +155,7 @@
    "type": "reel",
    "title": "عادي تبقى في عالم الأحلام وتترك الوصول للنتائج علينا 🚀",
    "url": "https://www.instagram.com/reel/Dg0tTwyCXP6/",
-   "views": 222577
+   "views": 222578
   },
   {
    "platform": "tiktok",
@@ -169,7 +169,7 @@
    "type": "reel",
    "title": "منو ما يبي نتايج مضمونة؟",
    "url": "https://www.instagram.com/reel/Dgx0ytcizgY/",
-   "views": 131611
+   "views": 131612
   },
   {
    "platform": "instagram",
