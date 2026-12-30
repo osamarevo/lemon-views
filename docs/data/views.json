@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2026-12-30T14:54:16.289604+03:00",
+ "updated": "2026-12-30T15:04:30.178347+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 1066744,
+ "total": 1066745,
  "platforms": {
   "instagram": 672146,
-  "tiktok": 390574,
+  "tiktok": 390575,
   "youtube": 4024
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2026-12-30T14:54:16.289604+03:00"
+   "at": "2026-12-30T15:04:30.178347+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2026-12-30T14:54:16.289604+03:00"
+   "at": "2026-12-30T15:04:30.178347+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2026-12-30T14:54:16.289604+03:00"
+   "at": "2026-12-30T15:04:30.178347+03:00"
   }
  },
  "history": [
@@ -154,7 +154,7 @@
   },
   {
    "date": "2026-12-30",
-   "total": 1066744
+   "total": 1066745
   }
  ],
  "top": [
@@ -198,7 +198,7 @@
    "type": "video",
    "title": "بدك مليون مشاهدة شوف الفيديو #مليون#فيو#لايك#كومنت",
    "url": "https://www.tiktok.com/@lemonproductuionss/video/7712842833593470260?utm_campaign=tt4d_open_api&utm_source=sbawcj8sttsixmy5zg",
-   "views": 91678
+   "views": 91679
   },
   {
    "platform": "tiktok",
