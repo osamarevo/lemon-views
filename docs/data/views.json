@@ -1,30 +1,30 @@
 {
  "demo": false,
- "updated": "2027-01-01T01:36:05.747510+03:00",
+ "updated": "2027-01-01T01:46:17.268765+03:00",
  "campaign": {
   "name": "المشاهدات المضمونة",
   "start": "2026-11-26",
   "days": 30,
   "target": 1000000
  },
- "total": 1067051,
+ "total": 1067056,
  "platforms": {
-  "instagram": 672286,
+  "instagram": 672291,
   "tiktok": 390741,
   "youtube": 4024
  },
  "status": {
   "instagram": {
    "ok": true,
-   "at": "2027-01-01T01:36:05.747510+03:00"
+   "at": "2027-01-01T01:46:17.268765+03:00"
   },
   "youtube": {
    "ok": true,
-   "at": "2027-01-01T01:36:05.747510+03:00"
+   "at": "2027-01-01T01:46:17.268765+03:00"
   },
   "tiktok": {
    "ok": true,
-   "at": "2027-01-01T01:36:05.747510+03:00"
+   "at": "2027-01-01T01:46:17.268765+03:00"
   }
  },
  "history": [
@@ -162,7 +162,7 @@
   },
   {
    "date": "2027-01-01",
-   "total": 1067051
+   "total": 1067056
   }
  ],
  "top": [
@@ -185,14 +185,14 @@
    "type": "reel",
    "title": "منو ما يبي نتايج مضمونة؟",
    "url": "https://www.instagram.com/reel/Dgx0ytcizgY/",
-   "views": 131634
+   "views": 131635
   },
   {
    "platform": "instagram",
    "type": "reel",
    "title": "التحدي بدأ، ليمون في ديسمبر رح تجيب مليوون مشاهدة!",
    "url": "https://www.instagram.com/reel/DgN5FPaC72T/",
-   "views": 127274
+   "views": 127276
   },
   {
    "platform": "instagram",
